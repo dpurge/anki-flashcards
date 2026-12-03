@@ -8,10 +8,11 @@ vars:
   BUILD_DATE:
     sh: date '+%Y-%m-%d'
   ITEMS: |
-    out/rust.apkg:dat/comp/rust/flashcard.yml
-    out/ai.apkg:dat/comp/ai/flashcard.yml
+    out/chinese-simplified.apkg:dat/lang-vocabulary/cmn-hans/flashcard.yml
   COMMENT: |
+    out/ai.apkg:dat/comp/ai/flashcard.yml
     out/devops.apkg:dat/comp/devops/flashcard.yml
+    out/rust.apkg:dat/comp/rust/flashcard.yml
 
     out/arabic.apkg:dat/lang-vocabulary/arb/flashcard.yml
     out/chinese-simplified.apkg:dat/lang-vocabulary/cmn-hans/flashcard.yml
