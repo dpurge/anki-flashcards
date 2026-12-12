@@ -39,7 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./isaenko-1954-vocabulary-pol-latn.csv
-    tags: ['isaenko-1954']
   - filename: ./lingshailuo-1955-vocabulary-pol-latn.csv
     tags: ['lingshailuo-1955']

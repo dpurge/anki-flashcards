@@ -49,7 +49,7 @@ data:
     tags: ['devops']
   - filename: ./architecture.yml
     tags: ['architecture']
-  - filename: ./cloud.yaml
+  - filename: ./cloud.yml
     tags: ['cloud']
-  - filename: ./vcs.yaml
+  - filename: ./vcs.yml
     tags: ['vcs']

@@ -39,11 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./boya-2013-vocabulary-pol-latn.csv
-    tags: ['boya-2013']
-  - filename: ./npcr-2019-vocabulary-pol-latn.csv
-    tags: ['npcr-2019']
-  - filename: ./schaum-2002-vocabulary-pol-latn.csv
-    tags: ['schaum-2002']
   - filename: ./yuedu-2009-vocabulary-pol-latn.csv
     tags: ['yuedu-2009']

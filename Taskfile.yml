@@ -7,38 +7,14 @@ vars:
     sh: git log -n 1 --format=%h
   BUILD_DATE:
     sh: date '+%Y-%m-%d'
-  ITEMS: |
-    out/chinese-simplified.apkg:dat/lang-vocabulary/cmn-hans/flashcard.yml
-  COMMENT: |
-    out/ai.apkg:dat/comp/ai/flashcard.yml
-    out/devops.apkg:dat/comp/devops/flashcard.yml
-    out/rust.apkg:dat/comp/rust/flashcard.yml
-
-    out/arabic.apkg:dat/lang-vocabulary/arb/flashcard.yml
-    out/chinese-simplified.apkg:dat/lang-vocabulary/cmn-hans/flashcard.yml
-    out/chinese-traditional.apkg:dat/lang-vocabulary/cmn-hant/flashcard.yml
-    out/czech.apkg:dat/lang-vocabulary/ces/flashcard.yml
-    out/dutch.apkg:dat/lang-vocabulary/nld/flashcard.yml
-    out/egyptian-arabic.apkg:dat/lang-vocabulary/arz/flashcard.yml
-    out/esperanto.apkg:dat/lang-vocabulary/epo/flashcard.yml
-    out/farsi.apkg:dat/lang-vocabulary/fas/flashcard.yml
-    out/finnish.apkg:dat/lang-vocabulary/fin/flashcard.yml
-    out/french.apkg:dat/lang-vocabulary/fra/flashcard.yml
-    out/german.apkg:dat/lang-vocabulary/deu/flashcard.yml
-    out/hebrew.apkg:dat/lang-vocabulary/heb/flashcard.yml
-    out/hungarian.apkg:dat/lang-vocabulary/hun/flashcard.yml
-    out/indonesian.apkg:dat/lang-vocabulary/ind/flashcard.yml
-    out/italian.apkg:dat/lang-vocabulary/ita/flashcard.yml
-    out/latin.apkg:dat/lang-vocabulary/lat/flashcard.yml
-    out/levantine-arabic.apkg:dat/lang-vocabulary/apc/flashcard.yml
-    out/lithuanian.apkg:dat/lang-vocabulary/lit/flashcard.yml
-    out/serbian.apkg:dat/lang-vocabulary/srp/flashcard.yml
-    out/spanish.apkg:dat/lang-vocabulary/spa/flashcard.yml
-    out/tajik.apkg:dat/lang-vocabulary/tgk/flashcard.yml
-    out/turkish.apkg:dat/lang-vocabulary/tur/flashcard.yml
-    out/ukrainian.apkg:dat/lang-vocabulary/ukr/flashcard.yml
-    out/uzbek.apkg:dat/lang-vocabulary/uzb/flashcard.yml
-    out/vietnamese.apkg:dat/lang-vocabulary/vie/flashcard.yml
+  VOCABULARY:
+    sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-vocabulary | grep '^...-....$'
+  MODELS:
+    sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-models | grep -v -e "_model" -e "_template" -e "arz"
+  IME:
+    sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-ime | grep -v -e "_model" -e "_template"
+  COMP:
+    sh: ls {{.ROOT_DIR | toSlash}}/dat/comp | grep -v -e "_model" -e "_template"
 
 tasks:
 
@@ -50,21 +26,89 @@ tasks:
   build:
     desc: Build all packages
     silent: true
+    # deps: [clean]
     cmds:
       - for:
-          var: ITEMS
-        task: build-package
+          var: VOCABULARY
+        task: build-vocabulary
         vars:
           ITEM: '{{ .ITEM }}'
+      - for:
+          var: MODELS
+        task: build-models
+        vars:
+          ITEM: '{{ .ITEM }}'
+      - for:
+          var: IME
+        task: build-ime
+        vars:
+          ITEM: '{{ .ITEM }}'
+      - for:
+          var: COMP
+        task: build-comp
+        vars:
+          ITEM: '{{ .ITEM }}'
+
+  build-vocabulary:
+    desc: Build vocabulary
+    internal: true
+    silent: true
+    cmds:
+    - task: build-package
+      vars:
+        INFILE: 'dat/lang-vocabulary/{{.ITEM}}/flashcard.yml'
+        OUTFILE: 'out/{{.ITEM}}-vocabulary.apkg'
+    requires:
+      vars:
+        - ITEM
+
+  build-models:
+    desc: Build models
+    internal: true
+    silent: true
+    cmds:
+    - task: build-package
+      vars:
+        INFILE: 'dat/lang-models/{{.ITEM}}/flashcard.yml'
+        OUTFILE: 'out/{{.ITEM}}-models.apkg'
+    requires:
+      vars:
+        - ITEM
+
+  build-ime:
+    desc: Build IME
+    internal: true
+    silent: true
+    cmds:
+    - task: build-package
+      vars:
+        INFILE: 'dat/lang-ime/{{.ITEM}}/flashcard.yml'
+        OUTFILE: 'out/{{.ITEM}}-ime.apkg'
+    requires:
+      vars:
+        - ITEM
+
+  build-comp:
+    desc: Build Comp
+    internal: true
+    silent: true
+    cmds:
+    - task: build-package
+      vars:
+        INFILE: 'dat/comp/{{.ITEM}}/flashcard.yml'
+        OUTFILE: 'out/{{.ITEM}}-comp.apkg'
+    requires:
+      vars:
+        - ITEM
 
   build-package:
     desc: Build package
     internal: true
     silent: true
     cmd: |
-      IFS=: read -r outfile infile <<< {{ .ITEM }}
-      echo "$(date '+%Y-%m-%d %H:%M:%S') ${outfile} ${infile}"
-      uv run anki-build build ./${infile} -o ./${outfile}
+      echo "$(date '+%Y-%m-%d %H:%M:%S') {{.OUTFILE}} {{.INFILE}}"
+      uv run anki-build build ./{{.INFILE}} -o ./{{.OUTFILE}}
     requires:
       vars:
-        - ITEM
+        - INFILE
+        - OUTFILE
