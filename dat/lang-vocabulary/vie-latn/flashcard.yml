@@ -39,5 +39,9 @@ video: []
 image: []
 
 data:
+  - filename: ./catlett-2005-vocabulary-pol-latn.csv
+    tags: ['catlett-2005']
   - filename: ./colloquial-2012-vocabulary-pol-latn.csv
     tags: ['colloquial-2012']
+  - filename: ./healy-2004-vocabulary-pol-latn.csv
+    tags: ['healy-2004']
