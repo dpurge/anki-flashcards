@@ -185,7 +185,7 @@ xe hơi			samochód	w dialekcie południowym
 xe ôm			taksówka motocyklowa	
 xe cấp cứu			karetka	w dialekcie północnym
 cứu thương			karetka	w dialekcie południowym
-Phrase	Grammar	Transcription	Translation	Notes
+# === 3 ===
 tài xế			szofer; kierowca	
 cô			młoda kobieta; pani	
 lên			wsiadać	
@@ -196,16 +196,16 @@ tiền			pieniądze
 được			w porządku	
 đến			przybyć do	
 rồi			już	
-gửi			dać (	N)
-gởi			dać (	S)
+gửi			dać	N
+gởi			dać	S
 giá			cena	
 được			musieć	
 tuổi			wiek	
-chè			herbata (	N)
-trà			herbata (	S)
+chè			herbata	N
+trà			herbata	S
 ăn			eat	
-thuê			wynająć (	N)
-mướn			wynająć (	S)
+thuê			wynająć	N
+mướn			wynająć	S
 phòng			pokój	
 trong			w	
 còn			ciągle mieć	
@@ -217,8 +217,8 @@ cho			dać
 phải			musieć	
 trả			płacić	
 đêm			noc	
-máy điều hòa			klimatyzator (	N)
-máy lạnh			klimatyzator (	S)
+máy điều hòa			klimatyzator	N
+máy lạnh			klimatyzator	S
 ti-vi			telewizor	
 truyền hình			telewizor	
 điện thoại			telefon	
@@ -232,8 +232,8 @@ mấy			ile
 ngày			dzień	
 tuần			tydzień	
 ở			być w	
-tầng			piętro (	N)
-lầu			piętro (	S)
+tầng			piętro	N
+lầu			piętro	S
 tháng			miesiąc	
 con			własne dziecko	
 hai (mươi) mốt			dwadzieścia jeden	

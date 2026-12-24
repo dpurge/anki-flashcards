@@ -27,12 +27,12 @@ el restaurante			restauracja
 gallego			galicyjski	
 el teatro			teatr	
 la plaza			plac	
-España	f		Hiszpania	
+España	N f		Hiszpania	
 el libro			książka	
 el diccionario			słownik	
 el español			język hiszpański	
 actual			obecny	
-el aula	f		aula; sala wykładowa	
+el aula	N f		aula; sala wykładowa	
 comprendo			rozumiem	
 comprender			rozumieć	
 la palabra			słowo	
@@ -207,25 +207,25 @@ con			z
 el perro			pies	
 la perra			suka	
 viajar			podróżować	
-México	m		Meksyk	
-Cuba	f		Kuba	
+México	N m		Meksyk	
+Cuba	N f		Kuba	
 la República Dominicana			Republika Dominikany	
-Puerto Rico	m		Portoryko	
-Guatemala	f		Gwatemala	
-Honduras	f		Honduras	
-Nicaragua	f		Nikaragua	
+Puerto Rico	N m		Portoryko	
+Guatemala	N f		Gwatemala	
+Honduras	N f		Honduras	
+Nicaragua	N f		Nikaragua	
 El Salvador			Salwador	
-Costa Rica	m		Kostaryka	
-Panamá	m		Panama	
-Venezuela	f		Wenezuela	
-Colombia	f		Kolumbia	
-Ecuador	m		Ekwador	
-Perú	m		Peru	
-Bolivia	f		Boliwia	
-Paraguay	m		Paragwaj	
-Chile	m		Czile	
-Uruguay	m		Urugwaj	
-Argentina	f		Argentyna	
+Costa Rica	N m		Kostaryka	
+Panamá	N m		Panama	
+Venezuela	N f		Wenezuela	
+Colombia	N f		Kolumbia	
+Ecuador	N m		Ekwador	
+Perú	N m		Peru	
+Bolivia	N f		Boliwia	
+Paraguay	N m		Paragwaj	
+Chile	N m		Czile	
+Uruguay	N m		Urugwaj	
+Argentina	N f		Argentyna	
 el mariachi			mariaczi	meksykański muzyk grający do tańca
 típico			typowy	
 el conjunto			zespół muzyczny	
@@ -750,7 +750,7 @@ el perfume			perfumy
 el padre			ojciec	
 la madre			matka	
 beis			beżowy	
-el agua	f		woda	
+el agua	N f		woda	
 el gorro			czapka	
 las gafas			okulary	
 el cliente			klient	
@@ -786,57 +786,57 @@ de moda			modny
 continuar			kontynuować	
 la expansión			ekspansja	
 internacional			międzynarodowy	
-Grecia	f		Grecja	
-Bélgica	f		Belgia	
-Suecia	f		Szwecja	
-Malta	f		Malta	
-Chipre	m		Cypr	
-Noruega	f		Norwegia	
-Israel	m		Izrael	
+Grecia	N f		Grecja	
+Bélgica	N f		Belgia	
+Suecia	N f		Szwecja	
+Malta	N f		Malta	
+Chipre	N m		Cypr	
+Noruega	N f		Norwegia	
+Israel	N m		Izrael	
 dirigir			kierować	
 el público			publiczność	
 femenino			kobiecy	
-Japón	m		Japonia	
-Turquía	f		Turcja	
-los Emiratos Árabes	pl		Emiraty Arabskie	
-Líbano	m		Liban	
-Kuwait	m		Kuwejt	
+Japón	N m		Japonia	
+Turquía	N f		Turcja	
+los Emiratos Árabes	N pl		Emiraty Arabskie	
+Líbano	N m		Liban	
+Kuwait	N m		Kuwejt	
 el Reino Unido			Zjednoczone Królestwo	
-Holanda	f		Holandia	
-Alemania	f		Niemcy	
-Polonia	f		Polska	
-Arabia Saudí	f		Arabia Saudyjska	
-Bahrein	m		Bahrajn	
-Canadá	m		Kanada	
-Austria	f		Austria	
-Dinamarca	f		Dania	
-Qatar	m		Katar	
-Andorra	f		Andora	
+Holanda	N f		Holandia	
+Alemania	N f		Niemcy	
+Polonia	N f		Polska	
+Arabia Saudí	N f		Arabia Saudyjska	
+Bahrein	N m		Bahrajn	
+Canadá	N m		Kanada	
+Austria	N f		Austria	
+Dinamarca	N f		Dania	
+Qatar	N m		Katar	
+Andorra	N f		Andora	
 construir			budować	
 la sede central			siedziba główna	
 empezar			zaczynać	
 la bolsa			giełda	
 cotizar en bolsa			być notowanym na giełdzie	
 introducirse			być wprowadzonym	
-Jordania	f		Jordania	
-Irlanda	f		Irlandia	
-Islandia	f		Islandia	
-Luxemburgo	m		Luksemburg	
+Jordania	N f		Jordania	
+Irlanda	N f		Irlandia	
+Islandia	N f		Islandia	
+Luxemburgo	N m		Luksemburg	
 la República Checa			Republika Czeska	
-Italia	f		Włochy	
+Italia	N f		Włochy	
 dedicado a			poświęcony	komu? czemu?
 la lencería			bielizna	
 imparable			niepowstrzymany	
 el crecimiento			wzrost	
-Suiza	f		Szwajcaria	
-Finlandia	f		Finlandia	
-Singapur	m		Singapur	
+Suiza	N f		Szwajcaria	
+Finlandia	N f		Finlandia	
+Singapur	N m		Singapur	
 la marca			znak; marka	
 infantil			dziecięcy	
-Rusia	f		Rosja	
-Malasia	f		Malezja	
-Eslovenia	f		Słowenia	
-Eslovaquia	f		Słowakia	
+Rusia	N f		Rosja	
+Malasia	N f		Malezja	
+Eslovenia	N f		Słowenia	
+Eslovaquia	N f		Słowakia	
 especializarse en			spacjalizować się w	
 el hogar			dom	
 la cosmética			kosmetyk	
@@ -844,9 +844,9 @@ convertirse en			przekształcić się w
 octavo			ósmy	
 el formato			format	
 comercial			handlowy	
-Estonia	f		Estonia	
-Letonia	f		Łotwa	
-Lituania	f		Litwa	
-Hungría	f		Węgry	
-Marruecos	m		Maroko	
-Rumanía	f		Rumunia	
+Estonia	N f		Estonia	
+Letonia	N f		Łotwa	
+Lituania	N f		Litwa	
+Hungría	N f		Węgry	
+Marruecos	N m		Maroko	
+Rumanía	N f		Rumunia	
