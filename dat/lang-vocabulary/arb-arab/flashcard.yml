@@ -40,17 +40,17 @@ video: []
 image: []
 
 data:
-  - filename: ./madina-1999-vocabulary-pol-latn.csv
-    tags: ['madina-1999']
-  - filename: ./fietz-2007-vocabulary-pol-latn.csv
-    tags: ['fietz-2007']
-  - filename: ./bagauddin-1992-vocabulary-pol-latn.csv
-    tags: ['bagauddin-1992']
-  - filename: ./hadjadji-1979-vocabulary-pol-latn.csv
-    tags: ['hadjadji-1979']
-  - filename: ./kurowski-1973-vocabulary-pol-latn.csv
-    tags: ['kurowski-1973']
-  - filename: ./sharbatov-1998-vocabulary-pol-latn.csv
-    tags: ['sharbatov-1998']
-  - filename: ./shirwani-2011-vocabulary-pol-latn.csv
-    tags: ['shirwani-2011']
+- filename: ./madina-1999-vocabulary-pol-latn.csv
+  tags: ['madina-1999']
+- filename: ./fietz-2007-vocabulary-pol-latn.csv
+  tags: ['fietz-2007']
+- filename: ./bagauddin-1992-vocabulary-pol-latn.csv
+  tags: ['bagauddin-1992']
+- filename: ./hadjadji-1979-vocabulary-pol-latn.csv
+  tags: ['hadjadji-1979']
+- filename: ./kurowski-1973-vocabulary-pol-latn.csv
+  tags: ['kurowski-1973']
+- filename: ./sharbatov-1998-vocabulary-pol-latn.csv
+  tags: ['sharbatov-1998']
+- filename: ./shirwani-2011-vocabulary-pol-latn.csv
+  tags: ['shirwani-2011']

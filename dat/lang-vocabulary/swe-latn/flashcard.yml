@@ -37,4 +37,7 @@ model:
 audio: []
 video: []
 image: []
-data: []
+
+data:
+- filename: ./muten-1954-vocabulary-pol-latn.csv
+  tags: ['muten-1954']

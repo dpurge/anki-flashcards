@@ -39,7 +39,7 @@ video: []
 image: []
 
 data:
-  - filename: ./mauger-1967-vocabulary-pol-latn.csv
-    tags: ['mauger-1967']
-  - filename: ./szypowska-1963-vocabulary-pol-latn.csv
-    tags: ['szypowska-1963']
+- filename: ./mauger-1967-vocabulary-pol-latn.csv
+  tags: ['mauger-1967']
+- filename: ./szypowska-1963-vocabulary-pol-latn.csv
+  tags: ['szypowska-1963']

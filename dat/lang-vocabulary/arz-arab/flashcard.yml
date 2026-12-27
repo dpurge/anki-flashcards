@@ -40,5 +40,5 @@ video: []
 image: []
 
 data:
-  - filename: ./bishweesh-2008-vocabulary-pol-latn.csv
-    tags: ['bishweesh-2008']
+- filename: ./bishweesh-2008-vocabulary-pol-latn.csv
+  tags: ['bishweesh-2008']

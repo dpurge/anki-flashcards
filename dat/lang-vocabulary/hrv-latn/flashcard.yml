@@ -39,5 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./krukowska-1985-vocabulary-pol-latn.csv
-    tags: ['krukowska-1985']
+- filename: ./krukowska-1985-vocabulary-pol-latn.csv
+  tags: ['krukowska-1985']

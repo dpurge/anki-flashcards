@@ -39,11 +39,11 @@ video: []
 image: []
 
 data:
-  - filename: ./colloquial-2012-vocabulary-pol-latn.csv
-    tags: ['colloquial-2012']
-  - filename: ./fsi-vocabulary-pol-latn.csv
-    tags: ['fsi']
-  - filename: ./catlett-2005-vocabulary-pol-latn.csv
-    tags: ['catlett-2005']
-  - filename: ./healy-2004-vocabulary-pol-latn.csv
-    tags: ['healy-2004']
+- filename: ./colloquial-2012-vocabulary-pol-latn.csv
+  tags: ['colloquial-2012']
+- filename: ./fsi-vocabulary-pol-latn.csv
+  tags: ['fsi']
+- filename: ./catlett-2005-vocabulary-pol-latn.csv
+  tags: ['catlett-2005']
+- filename: ./healy-2004-vocabulary-pol-latn.csv
+  tags: ['healy-2004']

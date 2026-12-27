@@ -37,4 +37,7 @@ model:
 audio: []
 video: []
 image: []
-data: []
+
+data:
+- filename: ./shtanov-2008-vocabulary-pol-latn.csv
+  tags: ['shtanov-2008']

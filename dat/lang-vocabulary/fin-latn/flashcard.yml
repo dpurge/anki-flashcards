@@ -39,5 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./chernjavskaja-2012-vocabulary-pol-latn.csv
-    tags: ['chernjavskaja-2012']
+- filename: ./chernjavskaja-2012-vocabulary-pol-latn.csv
+  tags: ['chernjavskaja-2012']

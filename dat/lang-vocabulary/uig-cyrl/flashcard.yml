@@ -39,5 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./kasymova-2005-vocabulary-pol-latn.csv
-    tags: ['kasymova-2005']
+- filename: ./kasymova-2005-vocabulary-pol-latn.csv
+  tags: ['kasymova-2005']
