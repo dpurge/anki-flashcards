@@ -39,7 +39,11 @@ video: []
 image: []
 
 data:
-  - filename: gute-reise-1982-vocabulary-pol-latn.csv
-    tags: ['gute-reise-1982']
-  - filename: nikiel-1976-vocabulary-pol-latn.csv
-    tags: ['nikiel-1976']
+- filename: gute-reise-1982-vocabulary-pol-latn.csv
+  tags: ['gute-reise-1982']
+- filename: nikiel-1976-vocabulary-pol-latn.csv
+  tags: ['nikiel-1976']
+- filename: listvin-2016-vocabulary-pol-latn.csv
+  tags: ['listvin-2016']
+- filename: noskov-2017-vocabulary-pol-latn.csv
+  tags: ['noskov-2017']

@@ -39,17 +39,7 @@ video: []
 image: []
 
 data:
-  - filename: ./kasatkina-2004/01.csv
-    tags: ['Kasatkina-01']
-  - filename: ./kasatkina-2004/02.csv
-    tags: ['Kasatkina-02']
-  - filename: ./kasatkina-2004/03.csv
-    tags: ['Kasatkina-03']
-  - filename: ./kasatkina-2004/04.csv
-    tags: ['Kasatkina-04']
-  - filename: ./kasatkina-2017/01.csv
-    tags: ['Kasatkina-01']
-  - filename: ./kasatkina-2017/02.csv
-    tags: ['Kasatkina-02']
-  - filename: ./kim-2006/a01.csv
-    tags: ['Kim-A01']
+- filename: ./kim-2006-vocabulary-pol-latn.csv
+  tags: ['kim-2006']
+- filename: ./kasatkina-2017-vocabulary-pol-latn.csv
+  tags: ['kasatkina-2017']

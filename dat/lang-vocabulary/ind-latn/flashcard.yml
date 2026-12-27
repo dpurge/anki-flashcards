@@ -39,5 +39,13 @@ video: []
 image: []
 
 data:
-  - filename: ./colloquial-2002-vocabulary-pol-latn.csv
-    tags: ['colloquial-2002']
+- filename: ./colloquial-2002-vocabulary-pol-latn.csv
+  tags: ['colloquial-2002']
+- filename: ./demidyuk-2013-vocabulary-pol-latn.csv
+  tags: ['demidyuk-2013']
+- filename: ./indonesian-way-vocabulary-pol-latn.csv
+  tags: ['indonesian-way']
+- filename: ./linguaphone-vocabulary-pol-latn.csv
+  tags: ['linguaphone']
+- filename: ./soravia-2002-vocabulary-pol-latn.csv
+  tags: ['soravia-2002']

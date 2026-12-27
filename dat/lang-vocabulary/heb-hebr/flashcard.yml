@@ -40,5 +40,11 @@ video: []
 image: []
 
 data:
-  - filename: ./rath-1918-vocabulary-pol-latn.csv
-    tags: ['rath-1918']
+- filename: ./biblical-vocabulary-pol-latn.csv
+  tags: ['biblical']
+- filename: ./rath-1918-vocabulary-pol-latn.csv
+  tags: ['rath-1918']
+- filename: ./kostenko-2014-vocabulary-pol-latn.csv
+  tags: ['kostenko-2014']
+- filename: ./chayat-2007-vocabulary-pol-latn.csv
+  tags: ['chayat-2007']

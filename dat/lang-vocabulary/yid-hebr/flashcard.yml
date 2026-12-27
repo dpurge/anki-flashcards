@@ -37,4 +37,7 @@ model:
 audio: []
 video: []
 image: []
-data: []
+
+data:
+  - filename: ./sandler-1989-vocabulary-pol-latn.csv
+    tags: ['sandler-1989']

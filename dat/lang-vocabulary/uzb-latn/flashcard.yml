@@ -38,5 +38,5 @@ audio: []
 video: []
 image: []
 data:
-  - filename: ./sng-2012-vocabulary-pol-latn.csv
-    tags: ['sng-2012']
+- filename: ./sng-2012-vocabulary-pol-latn.csv
+  tags: ['sng-2012']

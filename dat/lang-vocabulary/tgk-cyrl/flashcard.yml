@@ -39,7 +39,7 @@ video: []
 image: []
 
 data:
-  - filename: ./arzumanov-2019-vocabulary-pol-latn.csv
-    tags: ['arzumanov-2019']
-  - filename: ./makhadov-1993-vocabulary-pol-latn.csv
-    tags: ['makhadov-1993']
+- filename: ./arzumanov-2019-vocabulary-pol-latn.csv
+  tags: ['arzumanov-2019']
+- filename: ./makhadov-1993-vocabulary-pol-latn.csv
+  tags: ['makhadov-1993']

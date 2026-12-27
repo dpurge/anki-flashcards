@@ -39,7 +39,7 @@ video: []
 image: []
 
 data:
-  - filename: ./aula-2013-vocabulary-pol-latn.csv
-    tags: ['aula-2013']
-  - filename: ./lingo-2016-vocabulary-pol-latn.csv
-    tags: ['lingo-2016']
+- filename: ./aula-2013-vocabulary-pol-latn.csv
+  tags: ['aula-2013']
+- filename: ./lingo-2016-vocabulary-pol-latn.csv
+  tags: ['lingo-2016']

@@ -1,18 +1,18 @@
 Phrase	Grammar	Transcription	Translation	Notes
 # === 0 ===
-das Affrikate	n		afrykata	
-das Alphabet	n		alfabet	
-der Buchstabe	m		litera	
-buchstabieren	vt		literować	
-der Diphthong	m		dyftong	
+das Affrikate	N n		afrykata	
+das Alphabet	N n		alfabet	
+der Buchstabe	N m		litera	
+buchstabieren	V		literować	
+der Diphthong	N m		dyftong	
 eins			jeden	
-insgesamt	adv		razem; wszystkiego	
-der Konsonant	m		spółgłoska	
-der Laut	m		dźwięk	
-der Monophthong	m		monoftong	
-der Umlaut	m		przegłos	
-die Verbindung	f		połączenie	
-der Vokal	m		samogłoska	
+insgesamt	Adv		razem; wszystkiego	
+der Konsonant	N m		spółgłoska	
+der Laut	N m		dźwięk	
+der Monophthong	N m		monoftong	
+der Umlaut	N m		przegłos	
+die Verbindung	N f		połączenie	
+der Vokal	N m		samogłoska	
 wiederholen			powtarzać	
 zählen			liczyć	
 zusätzlich	a/adv		dodatkowy	
@@ -21,38 +21,38 @@ die Lektion			lekcja
 das Thema			temat	
 die Grammatik			gramatyka	
 der Unterricht			lekcja; zajęcia	
-die Stunde	f		godzina; lekcja	
-das Studium	n		studia	
+die Stunde	N f		godzina; lekcja	
+das Studium	N n		studia	
 der Satz			zdanie	
 das Wort			słowo; wyraz	
-das Interesse	n		zainteresowanie	
+das Interesse	N n		zainteresowanie	
 lernen			uczyć się	
-lehren	vt		uczyć	
+lehren	V		uczyć	
 kennen			znać	
 grüßen			pozdrawiać	
 beginnen			zaczynać; zaczynać się	
-bilden	vt		budować	
+bilden	V		budować	
 korrigieren			poprawiać	
 heißen			nazywać się	
 fehlen			brakować	
-üben	vt		ćwiczyć	
-übersetzen	vt		tłumaczyć	
+üben	V		ćwiczyć	
+übersetzen	V		tłumaczyć	
 verstehen			rozumieć	
-richtig	a		właściwy; poprawny	
-richtig	adv		dobrze; poprawnie	
-falsch	a		zły; niepoprawny	
-falsch	adv		źle; niepoprawnie	
-deutsch	a		niemiecki	
-deutsch	adv		po niemiecku	
-deutlich	a		wyraźny	
-deutlich	adv		wyraźnie	
+richtig	Adj		właściwy; poprawny	
+richtig	Adv		dobrze; poprawnie	
+falsch	Adj		zły; niepoprawny	
+falsch	Adv		źle; niepoprawnie	
+deutsch	Adj		niemiecki	
+deutsch	Adv		po niemiecku	
+deutlich	Adj		wyraźny	
+deutlich	Adv		wyraźnie	
 klar	a/adv		jasny; jasno	
-angenehm	a		miły; przyjemny	
-angenehm	adv		miło; przyjemnie	
-gleichfalls	adv		tak samo; również; też	
-schon	adv		już	
-schön	a		ładny; piękny	
-schön	adv		ładnie; pięknie	
+angenehm	Adj		miły; przyjemny	
+angenehm	Adv		miło; przyjemnie	
+gleichfalls	Adv		tak samo; również; też	
+schon	Adv		już	
+schön	Adj		ładny; piękny	
+schön	Adv		ładnie; pięknie	
 # === 2 ===
 der Name			imię; nazwisko	
 der Vorname			imię	
@@ -64,24 +64,24 @@ die Geschwister			rodzeństwo
 das Datum			data	
 der Ort			miejsce; miejscowość	
 die Stadt			miasto	
-das Dorf	n		wieś	
+das Dorf	N n		wieś	
 der Beruf			zawód	
 der Betrieb			przedsiębiorstwo; fabryka	
-die Ursache	f		przyczyna; powód	
-das Papier	n		papier	
-werden	vi		stać się; zostać	
+die Ursache	N f		przyczyna; powód	
+das Papier	N n		papier	
+werden	V		stać się; zostać	
 kommen			przychodzić; pochodzić	
-stammen	vi		pochodzić; wywodzić się	
+stammen	V		pochodzić; wywodzić się	
 leben			żyć	
 wohnen			mieszkać	
 besuchen			odwiedzać; zwiedzać	
 glauben			sądzić; wierzyć	
 prüfen			sprawdzać	
-ablegen	vt		odkładać; składać	np. egzamin
-anfangen	vt/vi		zaczynać	
-bereit	a		gotowy	
-vorbereiten	vt		przygotować	
-geboren sein	vi		być urodzonym	
+ablegen	V		odkładać; składać	np. egzamin
+anfangen	V		zaczynać	
+bereit	Adj		gotowy	
+vorbereiten	V		przygotować	
+geboren sein	V		być urodzonym	
 voll			pełny	
 einander	pron		nawzajem; wzajemnie	
 null			zero	
@@ -124,18 +124,18 @@ der Nachmittag			popołudnie	14-18 Uhr
 der Abend			wieczór	18-23 Uhr
 die Nacht			noc	23-04 Uhr
 die Uhr			zegar; godzina	
-die Hand	f		ręka	
-der Zahn	m		ząb	
+die Hand	N f		ręka	
+der Zahn	N m		ząb	
 das Gesicht			twarz	
 das Gericht			danie; potrawa	
-tun	vt/vi		robić; czynić	
+tun	V		robić; czynić	
 wecken			budzić	
-aufwachen	vi		budzić się	
+aufwachen	V		budzić się	
 aufstehen			wstawać	
 bleiben			pozostać	
 essen			jeść	
-verlaufen	vi		upływać	
-gelten	vi		obowiązywać; dotyczyć; mieć opinię; uchodzić za	
+verlaufen	V		upływać	
+gelten	V		obowiązywać; dotyczyć; mieć opinię; uchodzić za	
 schmecken			smakować	
 sich waschen			myć się	
 sich rasieren			golić się	
@@ -143,7 +143,7 @@ sich kämmen			czesać się
 sich anziehen			ubierać się	
 sich unterhalten			rozmawiać	
 sich putzen			czyścić sobie	
-gewöhnlich	a		zwykły	
-gewöhnlich	adv		zwykle	
+gewöhnlich	Adj		zwykły	
+gewöhnlich	Adv		zwykle	
 selbst			sam	
 fertig			gotowy	

@@ -39,9 +39,9 @@ video: []
 image: []
 
 data:
-  - filename: ./mroczko-1982-vocabulary-pol-latn.csv
-    tags: ['mroczko-1982']
-  - filename: ./nagy-2015-vocabulary-pol-latn.csv
-    tags: ['nagy-2015']
-  - filename: ./sandor-1961-vocabulary-pol-latn.csv
-    tags: ['sandor-1961']
+- filename: ./mroczko-1982-vocabulary-pol-latn.csv
+  tags: ['mroczko-1982']
+- filename: ./nagy-2015-vocabulary-pol-latn.csv
+  tags: ['nagy-2015']
+- filename: ./sandor-1961-vocabulary-pol-latn.csv
+  tags: ['sandor-1961']

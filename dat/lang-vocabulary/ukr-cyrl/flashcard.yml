@@ -39,6 +39,8 @@ video: []
 image: []
 
 data:
+  - filename: ./babenko-1999-vocabulary-pol-latn.csv
+    tags: ['babenko-1999']
   - filename: ./makarova-1975-vocabulary-pol-latn.csv
     tags: ['makarova-1975']
   - filename: ./yourself-2003-vocabulary-pol-latn.csv

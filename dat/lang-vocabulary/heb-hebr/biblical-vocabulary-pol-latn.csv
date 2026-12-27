@@ -1,33 +1,33 @@
 Phrase	Grammar	Transcription	Translation	Notes
 # === 1 ===
-אֶל	Pre		do; w kierunku; w; ku	
+אֶל	Pre		do; ku	
 אֱלֹהִים	N		Bóg; bogowie	
 אָמַר	V		powiedział	
 אֶ֫רֶץ	N		ziemia; kraj	
-אֲשֶׁר	Pro		kto; który; co	
+אֲשֶׁר	Pro		ten który	
 אֵת	Part		--	znacznik dopełnienia bliższego określonego
 אֵת	Pre		z	
-בְּ	Pre		w; przez; z	
-בּוֹא	V		przychodź; iść	
+בְּ	Pre		w	
+בּוֹא	V		przyjdź	
 בֵּן	N		syn	
 הֲ			czy	partykuła pytająca
 הַ			artykuł określony	
-הָיָה	V		był; stał się	
-וְ	Conj		i; też; nawet; lecz	
+הָיָה	V		był	
+וְ	Conj		i; a	
 יְהוָה	N		YHWH; PAN	
 יוֹם	N		dzień	
 יִשְׂרָאֵל	N		Izrael	
 כְּ	Pre		jak; według	
-כִּי	Conj		kiedy; jeśli; ponieważ; że	
+כִּי	Conj		ponieważ	
 כֹּל	N		wszystko; każdy	
-לְ	Pre		do; dla; w	
+לְ	Pre		do; dla	
 לֹא	Adv		nie	
 מֶ֫לֶךְ	N		król	
-עַל	Pre		na; ponad; o; przeciwko	
-עָשָׂה	V		robił; tworzył	
-אָב	N		ojciec; przodek	
-אִישׁ	N		mąż; człowiek	
-אִם	Conj		jeśli; wtedy	
+עַל	Pre		na; nad; o	
+עָשָׂה	V		robił	
+אָב	N		ojciec	
+אִישׁ	N		mąż; mężczyzna	
+אִם	Conj		jeśli	
 אֲנִי	Pro		ja	
 אָנֹכִי	Pro		ja	
 בַּ֫יִת	N		dom	
@@ -36,24 +36,24 @@ Phrase	Grammar	Transcription	Translation	Notes
 דָּוִד	N		Dawid	
 הוּא	Pro		on; tamten	
 הוֹצִיא	V		wyprowadził	
-הָלַךְ	V		chodził; szedł	
+הָלַךְ	V		szedł	
 הֵם	Pro		oni; tamci	
 הֵ֫מָּה	Pro		one; tamte	
 הֵן	Pro		one; tamte	
 הִנֵּה	Intrj		oto	
 הֵ֫נָּה	Pro		one; tamte	
-זֹאת	Pro		to	
-זֶה	Pro		to	
-יָד	N		ręka; siła	
+זֹאת	Pro		ta	
+זֶה	Pro		ten	
+יָד	N		ręka	
 יָצָא	V		wyszedł	
 יָשַׁב	V		siedział; mieszkał	
-לִפְנֵי	Pre		przed; w obecności	
+לִפְנֵי	Pre		przed	
 מִן	Pre		z; od	
 נָתַן	V		dał	
 עַד	Pre		aż; do	
 עִיר	N		miasto	
 עִם	Pre		z	
-עַם	N		naród; krewny	ze strony ojca
+עַם	N		naród; krewny ze strony ojca	
 פָּנֶה	N		przód; twarz; powierzchnia	
 פָּנִים	N		twarz	
 רָאָה	V		widział	
@@ -1258,27 +1258,27 @@ Phrase	Grammar	Transcription	Translation	Notes
 שְׁתֵּים עֶשְׂרֵה	Num		dwanaście	
 תְּמוּנָה	N		podobieństwo; forma	
 # === 14 ===
-יַמִּים	pl		morza	liczba mnoga od יָם
-שָׁנִים	pl		lata	liczba mnoga od שָׁנָה
-שָׁנוֹת	pl		lata	liczba mnoga od שָׁנָה
-אָבוֹת	pl		ojcowie	liczba mnoga od אָב
-אָחִים	pl		bracia	liczba mnoga od אָח
-אֲנָשִׁים	pl		mężczyźni	liczba mnoga od אִישׁ
-אִמּוֹת	pl		matki	liczba mnoga od אֵם
-נָשִׁים	pl		kobiety	liczba mnoga od אִשָּׁה
-בָּתִּים	pl		domy	liczba mnoga od בַּ֫יִת
-בָּנִים	pl		synowie	liczba mnoga od בֵּן
-בָּנוֹת	pl		córki	liczba mnoga od בַּת
-דּוֹרִים	pl		pokolenia	liczba mnoga od דּוֹר
-דּוֹרוֹת	pl		pokolenia	liczba mnoga od דּוֹר
-חָרִים	pl		góry	liczba mnoga od הַר
-חֻקִּים	pl		statuty	liczba mnoga od חֹק
-יָדַ֫יִם	pl		ręce; moce	liczba mnoga od יָד
-יָמִים	pl		dni	liczba mnoga od יוֹם
-מִצְוֹת	pl		przykazania	liczba mnoga od מִצְוָה
-מָקוֹמוֹת	pl		miejsca	liczba mnoga od מָקוֹם
-עָרִים	pl		miasta	liczba mnoga od עִיר
-עַמִּים	pl		narody	liczba mnoga od עַם
-קוֹלוֹת	pl		głosy	liczba mnoga od קוֹל
-רָאשִׁים	pl		głowy	liczba mnoga od רֹאשׁ
-שֵׁמוֹת	pl		imiona	liczba mnoga od שֵׁם
+יַמִּים	N pl		morza	liczba mnoga od יָם
+שָׁנִים	N pl		lata	liczba mnoga od שָׁנָה
+שָׁנוֹת	N pl		lata	liczba mnoga od שָׁנָה
+אָבוֹת	N pl		ojcowie	liczba mnoga od אָב
+אָחִים	N pl		bracia	liczba mnoga od אָח
+אֲנָשִׁים	N pl		mężczyźni	liczba mnoga od אִישׁ
+אִמּוֹת	N pl		matki	liczba mnoga od אֵם
+נָשִׁים	N pl		kobiety	liczba mnoga od אִשָּׁה
+בָּתִּים	N pl		domy	liczba mnoga od בַּ֫יִת
+בָּנִים	N pl		synowie	liczba mnoga od בֵּן
+בָּנוֹת	N pl		córki	liczba mnoga od בַּת
+דּוֹרִים	N pl		pokolenia	liczba mnoga od דּוֹר
+דּוֹרוֹת	N pl		pokolenia	liczba mnoga od דּוֹר
+חָרִים	N pl		góry	liczba mnoga od הַר
+חֻקִּים	N pl		statuty	liczba mnoga od חֹק
+יָדַ֫יִם	N pl		ręce; moce	liczba mnoga od יָד
+יָמִים	N pl		dni	liczba mnoga od יוֹם
+מִצְוֹת	N pl		przykazania	liczba mnoga od מִצְוָה
+מָקוֹמוֹת	N pl		miejsca	liczba mnoga od מָקוֹם
+עָרִים	N pl		miasta	liczba mnoga od עִיר
+עַמִּים	N pl		narody	liczba mnoga od עַם
+קוֹלוֹת	N pl		głosy	liczba mnoga od קוֹל
+רָאשִׁים	N pl		głowy	liczba mnoga od רֹאשׁ
+שֵׁמוֹת	N pl		imiona	liczba mnoga od שֵׁם

@@ -39,7 +39,9 @@ video: []
 image: []
 
 data:
-  - filename: ./without-teacher/01.csv
-    tags: ['Without-01']
-  - filename: ./without-teacher/02.csv
-    tags: ['Without-02']
+- filename: ./borowska-1991-vocabulary-pol-latn.csv
+  tags: ['borowska-1991']
+- filename: ./rytova-1994-vocabulary-pol-latn.csv
+  tags: ['rytova-1994']
+- filename: ./xorikov-2006-vocabulary-pol-latn.csv
+  tags: ['xorikov-2006']

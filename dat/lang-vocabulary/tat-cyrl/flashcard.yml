@@ -39,7 +39,5 @@ video: []
 image: []
 
 data:
-  - filename: ./litvinov-1994/01.csv
-    tags: ['Litvinov-01']
-  - filename: ./litvinov-1994/02.csv
-    tags: ['Litvinov-02']
+  - filename: ./litvinov-1994-vocabulary-pol-latn.csv
+    tags: ['litvinov-1994']

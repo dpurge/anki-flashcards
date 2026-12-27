@@ -1,5 +1,8 @@
 version: '3'
 
+# task clean build
+# task clean build APKG=heb-hebr-vocabulary
+
 vars:
   GIT_BRANCH:
     sh: git rev-parse --abbrev-ref HEAD
@@ -21,7 +24,7 @@ tasks:
   clean:
     desc: Delete generated files
     cmds:
-      - rm -f {{ .TASKFILE_LOCATION }}/out/*.apkg
+      - find "{{ .TASKFILE_LOCATION }}/out" -maxdepth 1 -type f -name '*.apkg' -delete
 
   build:
     desc: Build all packages
@@ -33,26 +36,33 @@ tasks:
         task: build-vocabulary
         vars:
           ITEM: '{{ .ITEM }}'
+        if: '[ -z "{{.APKG}}" ] || [ "{{.APKG}}" = "{{.ITEM}}-vocabulary" ]'
       - for:
           var: MODELS
         task: build-models
         vars:
           ITEM: '{{ .ITEM }}'
+        if: '[ -z "{{.APKG}}" ] || [ "{{.APKG}}" = "{{.ITEM}}-models" ]'
       - for:
           var: IME
         task: build-ime
         vars:
           ITEM: '{{ .ITEM }}'
+        if: '[ -z "{{.APKG}}" ] || [ "{{.APKG}}" = "{{.ITEM}}-ime" ]'
       - for:
           var: COMP
         task: build-comp
         vars:
           ITEM: '{{ .ITEM }}'
+        if: '[ -z "{{.APKG}}" ] || [ "{{.APKG}}" = "{{.ITEM}}-comp" ]'
 
   build-vocabulary:
     desc: Build vocabulary
     internal: true
     silent: true
+    preconditions:
+      - sh: test -f 'dat/lang-vocabulary/{{.ITEM}}/flashcard.yml'
+        msg: 'Create a dat/lang-vocabulary/{{.ITEM}}/flashcard.yml file before building vocabulary.'
     cmds:
     - task: build-package
       vars:

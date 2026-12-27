@@ -39,7 +39,7 @@ video: []
 image: []
 
 data:
-  - filename: ./gofortieva-1976-vocabulary-pol-latn.csv
-    tags: ['gofortieva-1976']
-  - filename: ./martynenko-2019-vocabulary-pol-latn.csv
-    tags: ['martynenko-2019']
+- filename: ./gofortieva-1976-vocabulary-pol-latn.csv
+  tags: ['gofortieva-1976']
+- filename: ./martynenko-2019-vocabulary-pol-latn.csv
+  tags: ['martynenko-2019']
