@@ -3,61 +3,63 @@ Phrase	Grammar	Transcription	Translation	Notes
 be	V		być	
 have	V		mieć	
 not	Adv		nie	
-all	Adj		wszystkie; cały; wszystko	
-so	Adv		więc; tak; zatem; dlatego; aż	
+all	Adj		cały; wszystko	
+so	Adv		więc; zatem	
 one	Num		jeden	
-can	V		może; puszka	
-will	V		będzie; testament	
-just	Adv		właśnie; tylko; po prostu	
-like	V		lubić; przypodobać się	
-up	Adv		w górę; wyżej	
+can	V		może	
+can	N		puszka	
+will	V		będzie	
+will	N		testament	
+just	Adv		właśnie; po prostu	
+like	V		lubić	
+up	Adv		w górę	
 out	Adv		na zewnątrz	
 when	Adv		kiedy	
 much	Adj		dużo; wiele	
-do	V		robić; wykonywać	
-no	Adj		żaden; żadnego; żadna; żadnych	
+do	V		robić	
+no	Adj		żaden	
 there	Adv		tam	
 time	N		czas	
 get	V		otrzymać; zdobyć	
-new	Adj		nowy; niedawny	
+new	Adj		nowy	
 people	N		ludzie	
 how	Adv		jak	
-some	Adj		niektóry; jakiś; trochę	
+some	Adj		jakiś; trochę	
 also	Adv		również; także	
-now	Adv		teraz; obecnie	
-other	Adj		inny; pozostały	
-good	Adj		dobry; wysokiej jakości	
+now	Adv		teraz	
+other	Adj		inny	
+good	Adj		dobry	
 only	Adv		tylko	
-first	Adj		pierwszy; początkowy	
+first	Adj		pierwszy	
 know	V		wiedzieć; znać	
-see	V		widzieć; dostrzegać	
+see	V		widzieć	
 two	Num		dwa	
-make	V		tworzyć; produkować	
+make	V		wytwarzać; robić	
 think	V		myśleć; uważać	
-any	Adj		jakikolwiek; dowolny; jeden	
+any	Adj		jakikolwiek; dowolny	
 then	Adv		następnie	
-back	Adv		do tyłu; na tył	
-want	V		chcieć; pragnąć	
-go	V		iść; jechać; ruszać się; działać; funkcjonować	
+back	Adv		do tyłu	
+want	V		chcieć	
+go	V		iść; jechać	
 well	Adv		dobrze	
 say	V		mówić	
 way	N		droga; sposób	
 very	Adv		bardzo	
 where	Adv		gdzie	
-even	Adv		nawet; zaskakująco	
+even	Adv		nawet	
 here	Adv		tutaj	
-need	V		potrzebować; wymagać	
+need	V		potrzebować	
 really	Adv		naprawdę; rzeczywiście	
 right	Adj		poprawny	
 work	V		pracować; wykonywać zadanie	
 year	N		rok	
 day	N		dzień	
 too	Adv		też	
-off	Adv		precz; z dala	
+off	Adv		precz	
 why	Adv		dlaczego	
 still	Adv		nadal; wciąż	
-take	V		brać; chwytać; rozumieć	
-many	Adj		wiele; liczne; dużo	
+take	V		brać; chwytać	
+many	Adj		wiele; dużo	
 never	Adv		nigdy	
 life	N		życie	
 world	N		świat	
@@ -80,40 +82,40 @@ around	Adv		wokół; dookoła
 always	Adv		zawsze	
 find	V		znaleźć; odkryć	
 help	V		pomagać; ułatwiać	
-high	Adj		wysoki; znaczny; duży	
+high	Adj		wysoki	
 little	Adj		mały; niewiele	
 old	Adj		stary; wiekowy	
 own	V		posiadać; być właścicielem	
 thing	N		rzecz; przedmiot	
 game	N		gra; rozgrywka	
-give	V		dawać; przekazywać	
-house	N		dom; mieszkanie	
-place	N		miejsce; przestrzeń	
+give	V		dawać	
+house	N		dom	
+place	N		miejsce	
 school	N		szkoła	
 again	Adv		jeszcze raz; ponownie	
 next	Adj		następny	
-each	Adj		każdy; każdy pojedynczy	
+each	Adj		każdy	
 mr	N		pan	
 end	N		koniec; kres; cel	
-show	V		pokazywać; prezentować	
-big	Adj		duży; obszerny	
-feel	V		odczuwać; czuć	
+show	V		pokazywać	
+big	Adj		duży	
+feel	V		czuć	
 # === 2 ===
-sure	Adj		pewny; pewien siebie	
+sure	Adj		pewny	
 team	N		zespół; drużyna	
 ever	Adv		kiedykolwiek; w ogóle	
 family	N		rodzina	
 keep	V		zachowywać; kontynuować	
 please	V		proszę; sprawiać przyjemność; zadowalać	
-put	V		położyć; umieścić; kłaść; dawać; wkładać; umieszczać; stawiać; składać; przepuszczać; wystawiać; przykładać; rzucać; inwestować; dawać do zrozumienia; przedstawiać; puszczać; wystawiać na sprzedaż	
-money	N		pieniądze; waluta	
+put	V		położyć; umieścić; wkładać; stawiać	
+money	N		pieniądze	
 free	Adj		darmowy; wolny	
 second	Adj		drugi	
 away	Adv		daleko; precz	
 left	Adj		lewy	
 number	N		liczba	
 city	N		miasto	
-lot	N		wiele; dużo; partia; los; działka	
+lot	N		wiele; dużo; los; działka	
 name	N		imię; nazwa	
 night	N		noc	
 play	V		bawić się; grać	
@@ -138,15 +140,15 @@ system	N		system; układ; mechanizm
 week	N		tydzień	
 already	Adv		już	
 case	N		przypadek; sytuacja	
-person	N		osoba; człowiek	
-today	N		dziś; dzisiaj	
+person	N		osoba	
+today	N		dzisiaj	
 change	V		zmieniać; zmieniać się	
 enough	Adj		wystarczająco; wystarczający	
 full	Adj		pełny	
 live	V		mieszkać; żyć	
 point	N		punkt; punkt widzenia	
-read	V		czytać; interpretować	
-tell	V		mówić; opowiadać; donosić; przekazywać	
+read	V		czytać	
+tell	V		mówić; opowiadać; powiadomić	
 yet	Adv		dotychczas	
 bad	Adj		zły	
 hard	Adj		trudny; twardy; stanowczy	
@@ -165,9 +167,9 @@ national	Adj		narodowy; krajowy
 small	Adj		mały; niewielki	
 white	Adj		biały	
 far	Adj		daleki	
-job	N		praca; zatrudnienie	
+job	N		praca; zatrudnienie; robota	
 side	N		strona; bok	
-try	V		próbować; spróbować	
+try	V		próbować	
 actually	Adv		właściwie; faktycznie; w rzeczywistości; tak naprawdę	
 later	Adv		później	
 line	N		linia; szereg	
@@ -187,12 +189,12 @@ follow	V		podążać; śledzić; naśladować; stosować się; nastąpić; być 
 law	N		prawo	
 together	Adv		razem	
 war	N		wojna	
-whole	Adj		cały; pełny; całość	
+whole	Adj		cały; pełen	
 car	N		samochód	
 face	N		twarz; aspekt; oblicze; mierzyć się; stawić czoła	
 kind	Adj		życzliwy; miły; rodzaj	
 maybe	Adv		może; być może	
-president	N		prezydent; głowa państwa	
+president	N		prezydent	
 story	N		opowiadanie; historia	
 course	N		ścieżka; kurs	
 health	N		zdrowie	
