@@ -39,6 +39,8 @@ video: []
 image: []
 
 data:
+- filename: ./jaworowski-1965-vocabulary-pol-latn.csv
+  tags: ['jaworowski-1965']
 - filename: ./murell-1987-vocabulary-pol-latn.csv
   tags: ['murell-1987']
 - filename: ./ryzhova-2017-vocabulary-pol-latn.csv
