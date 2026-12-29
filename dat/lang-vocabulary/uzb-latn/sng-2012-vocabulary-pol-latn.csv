@@ -1,5 +1,5 @@
 Phrase	Grammar	Transcription	Translation	Notes
-# === a2-1 ===
+# === 1 ===
 aka			brat	
 vatan			ojczyzna	
 kitob			książka	
@@ -7,167 +7,412 @@ ayol			kobieta
 xat			list	
 non			chleb	
 daftar			zeszyt	
-yo’l			droga	
+yöl			droga	
 uy			dom	
-kishi			człowiek	
-aql			rozum	
-xabar			wiadoność	
+kişi			osoba; człowiek	
+aql			umysł; rozum	
+xabar			wiadomość; nowina; wieść	
 maktab			szkoła	
 dada			tata	
 yer			ziemia	
 suv			woda	
-gul			kwiatek	
-choy			herbata	
-mana bu			właśnie to	
+gul			kwiat	
+çoy			herbata	
+mana bu			to jest	
 kim			kto	
 nima			co	
-aytmoq			powiedzieć	
-olmoq			brać	
-qilmoq			robić	
-ochmoq			otworzyć	
+aytmoq			powiedzieć; informować	
+olmoq			brać; zażywać	
+qilmoq			robić; czynić	
+oçmoq			otwierać; otwierać się	
 bermoq			dać	
-o’tirmoq			usiąść	
-bormoq			pójść	
+ötirmoq			siadać	
+bormoq			iść	
 uxlamoq			spać	
 yurmoq			iść	
-aqlli			rozumny	
+aqlli			mądry	
 baland			wysoki	
 dono			mądry	
-haqiqiy			prawdziwy	
-issiq			gorący	
-katta			duży	
-kichik			młodszy	
+haqiqiy			prawdziwy; rzeczywisty	
+issiq			gorący; ciepły	
+katta			duży; wielki	
+kiçik			mały; młodszy	
 past			niski	
-sovuq			zimny	
-yaxshi			dobry	
-yosh			młody	
-chiroyli			ładny	
-bor			jest; istnieje	
-yo’q			nie ma; nie istnieje	
-bir			jeden	
-birinchi			pierwszy	
-yigirma			dwadzieścia	
-yigirmanchi			dwudziesty	
-ikki			dwa	
-ikkinchi			drugi	
-o’ttiz			trzydzieści	
-o’ttizinchi			trzydziesty	
-uch			trzy	
-uchinchi			trzeci	
-qirq			czterdzieści	
-qirqinchi			czterdziesty	
-to’rt			czterty	
-to’rtinchi			czwarty	
-ellik			pięćdziesiąt	
-elliginchi			pięćdziesiąty	
-besh			pięć	
-beshinchi			piąty	
-oltmish			sześćdziesiąt	
-oltmishinchi			sześćdziesiąty	
-olti			sześć	
-oltinchi			szósty	
-yetmish			siedemdziesiąt	
-yetmishinchi			siedemdziesiąty	
-yetti			siedem	
-yettinchi			siódmy	
-sakson			osiemdziesiąt	
-saksoninchi			osiemdziesiąty	
-sakkiz			osiem	
-sakkizinchi			ósmy	
-to’qson			dziewięćdziesiąt	
-to’qsoninchi			dziewięćdziesiąty	
-to’qqiz			dziewięć	
-to’qqizinchi			dziewiąty	
-yuz			sto	
-yuzinchi			setny	
-o’n			dziesięć	
-o’ninchi			dziesiąty	
-ming			tysiąc	
-minginchi			tysiączny	
-# === a2-2 ===
-kayfiyat			nastrój; samopoczucie	
-kech			wieczór	
+sovuq			zimny; çłodny	
+yaxşi			dobry	
+yoş			młody; młodzieńczy	
+çiroyli			piękny	
+bor			jest; ma	
+yöq			nie	
+# === 2 ===
+kayfiyat			nastrój	
+keç			wieczór	
 kun			dzień	
 mehmon			gość	
-mezbon			gospodyni domu	
-salomlashish			powitanie; pozdrowienie	
-sog’lik			zdrowie	
-tong			świt	
-xayrlashish			pożegnanie	
-о’g’il			syn	
+mezbon			gospodarze	
+salomlaşiş			powitanie	
+soğlik			zdrowie	
+tong			świt; świtanie	
+xayrlaşiş			pożegnanie	
+öğil			syn	
 оt			imię	
 ism			imię	
-barcha			wszyscy	
-bari			wszyscy	
-hamma			wszyscy	
-qanday?			jak?	
-qalay?			jak?	
-necha?			ile?	
-nechta?			ile?	
+barça			wszyscy; wszystko	
+bari			wszyscy; wszystko	
+hamma			wszyscy; wszystko	
+qanday? qalay?			jak	
+neça? neçta?			ile	
 kelmoq			przychodzić	
-ketmoq			odchodzić	
-ko’rsatmoq			pokazać	
-qaramoq			patrzeć	
-salomlashmoq			witać się	
-uyg’onmoq			budzić się	
-xayrlashmoq			żegnać się	
-chiqmoq			wychodzić	
-ko’k			niebieski	
+ketmoq			odchodzić; znikać	
+körsatmoq			pokazywać; wskazywać	
+qaramoq			patrzeć; oglądać	
+salomlaşmoq			witać	
+uyğonmoq			budzić się; przebudzać się	
+xayrlaşmoq			żegnać się	
+çiqmoq			wychodzić	
+kök			niebieski; błękitny	
 mazali			smaczny	
 oq			biały	
-shirin			słodki	
+şirin			słodki; pyszny	
 qora			czarny	
-Assalomu alaykum!			Dzień dobry!	Pokój z wami!
-Salomatmisiz?			Jesteście zdrowi?	
-Salomatmisan?			Jesteś zdrowy?	
-Ishlaringiz qanday?			Jak wasze sprawy?	
-Ishlaring qanday?			Jak twoje sprawy?	
-Ahvollaringiz yaxshimi?			Jak wasze zdrowie?	
-Ahvollaring yaxshimi?			Jak twoje zdrowie?	
-Kayfiyatlaringiz yaxshimi?			Macie się dobrze?	
-Kayfiyatlaring yaxshimi?			Masz się dobrze?	
-Xayrli tong!			Dzień dobry!	rano
-Salom!			Cześć!	
-Xayrli kun!			Dzień dobry!	
-Qalaysan?			Jak się masz?	
-Xayrli kech!			Dobry wieczór!	
-Yaxshimisan?			Jak się masz?	
-Xayrli tun!			Dobranoc!	
-Xayr!			Żegnajcie! Żegnaj!	
-Sog’ bo’ling!			Bądźcie zdrowi!	
-Sog’bo’l!			Badź zdrów!	
-Sog’omon bo’ling!			Bądźcie zdrowi!	
-Yaxshi qoling!			Zostańcie w pokoju!	
-Ko’rishguncha!			Do widzenia!	
-Uchrashguncha!			Do widzenia!	
-# === a2-3 ===
-yo’ldosh			towarzysz podróży	
-do’st			przyjaciel	
+# === 3 ===
+yöldoş			towarzysz; satelita	
+döst			przyjaciel	
 dugona			przyjaciółka	
-o’rtoq			towarzysz	
-tanish			znajomy; kolega	
-shahar			miasto	
-qishloq			wieś	
+örtoq			towarzysz	
+taniş			znajomy; przyjaciel	
+şahar			miasto	
+qişloq			wieś	
 oila			rodzina	
-hovli			podwórze	
+hovli			dziedziniec; podwórko	
 xonadon			dom; rodzina	
-qo’shni			sąsiad	
+qöşni			sąsiad	
 hamkasb			kolega	
 deraza			okno	
-eshik			drzwi	
-darvoza			brama	
-dasturxon			obrus	
-kichik			mały	
-kichkintoy			mały	
-katta			duży	
-qiziqarli			interesujący	
-keng			szeroki	
-qaysi?			jaki?	
-o’zim			sam; sama	
-tanishmoq			poznać się	
-ko’rmoq			zobaczyć	
-yashamoq			żyć	
+eşik			drzwi	
+darvoza			brama; wrota	
+dasturxon			obrus; stół	
+kiçik			mały; młody	
+kiçkintoy			mały; młody	
+katta			duży; wielki	
+qiziqarli			ciekawy	
+keng			szeroki; obszerny; rozległy	
+qaysi?			który; co; jaki	
+özim			sam; sama	
+tanişmoq			poznać	
+körmoq			widzieć	
+yaşamoq			żyć	
 bilmoq			wiedzieć	
-joylashmoq			znajdować się; osiąść	
-ishlamoq			pracować	
-o’qimoq			uczyć się; czytać	
+joylaşmoq			znajdować się; być usytuowanym	
+işlamoq			pracować	
+öqimoq			uczyć się; czytać	
+# === 4 ===
+asar			dzieło sztuki	
+aşula			piosenka	
+baxt			szczęście	
+bayram			święto	
+bino			budynek; pomieszczenie	
+bola			dziecko	
+dala			pole	
+davlat			państwo; kraj	
+döst			przyjaciel	
+gul			kwiat	
+imtihon			egzamin; sprawdzian	
+kun			dzień	
+maydon			plac; obszar	
+talaba			student	
+tarix			historia; dzieje	
+vaqt			czas	
+Duşanba			poniedziałek	
+Juma			piątek	
+Seşanba			wtorek	
+Şanba			sobota	
+Chorşanba			środa	
+Yakşanba			niedziela	
+Payşanba			czwartek	
+a’loçi			wspaniały; doskonały	
+puşti			różowy	
+badiiy			artystyczny	
+sariq			żółty	
+rangli			kolorowy	
+qizil			czerwony	
+sekin			powoli	
+tez			szybki; chyży	
+qanаqa?			jaki	
+qaçon?			kiedy	
+neçançi?			który	
+qaçondan beri			od kiedy	
+nega?			dlaczego; po co	
+sevmoq			kochać	
+sözlamoq			mówić	
+söramoq			pytać	
+tugatmoq			zakończyć	
+turmoq			stać; wstać	
+topşirmoq			zdać; oddawać	
+xohlamoq			pragnąć; chcieć	
+yozmoq			pisać	
+yoqmoq			podobać się; cieszyć	
+yaxşi körmoq			podobać się	
+yiğilmoq			zbierać się	
+qatnaşmoq			uczestniczyć	
+# === 5 ===
+baho			ocena; cena	
+kasb			zawód	
+kayfiyat			nastrój	
+kelajak			przyszłość	
+muhandis			inżynier	
+öqituvçi			nauczyciel	
+örin			miejsce	
+oila			rodzina	
+ovoz			głos	
+oy			miesiąc; księżyc	
+şifokor			lekarz	
+yomğir			deszcz	
+bugun			dzisiaj; dziś	
+ertaga			jutro	
+hozir			teraz; obecnie	
+keça			wczoraj; noc; wieczór	
+keçqurun			wieczorem	
+yaqin			blisko; niedaleko	
+ahil			przyjazny; serdeczny	
+botir			dzielny	
+inoq			przyjazny; życzliwy	
+qança?			ile	
+bitirmoq			zakończyć; dokończyć	
+kirmoq			wejść; wchodzić	
+kutmoq			czekać	
+söylamoq			mówić	
+tabriklamoq			gratulować	
+tinglamoq			słuchać	
+tilamoq			żądać; pragnąć	
+topmoq			znaleźć; odkryć	
+tuğilmoq			narodzić się	
+şuğullanmoq			zajmować się	
+# === 6 ===
+bozor			bazar	
+çegara			granica	
+daraxt			drzewo	
+janub			południe	
+köçа			ulica	
+mevalar			owoce	
+mаhаllа			dzielnica; sąsiedztwo	
+qişlоq			wieś	
+taniş			znajomy	
+tuman			mgła	
+yordam			pomoc	
+ölkа			kraj; okolica	
+örtoq			towarzysz	
+şarq			wschód	
+kam			niewiele	
+oz			niewiele	
+köp			wiele; dużo	
+tongda			rano	
+tuşlikda			w czasie obiadu	
+uzoq			daleko	
+toza			czysty	
+boy			bogaty	
+heç kim			nikt	
+heç narsa			nic	
+tuğilmoq			rodzić się	
+çiqmоq			wychodzić	
+yurmoq			iść	
+kutmоq			czekać	
+bormoq			jeździć; wybierać	
+kirmоq			wejść	
+ötirmoq			siedzieć	
+pişirmоq			gotować; warzyć	
+turmoq			stać	
+körsatmоq			pokazywać	
+aylanmoq			spacerować	
+sayr qilmoq			spacerować	
+tayyorlamoq			przygotować; gotować	
+joylaşmoq			znajdować się; być usytuowanym	
+balki			może; prawdopodobnie	
+kerak			potrzebny; konieczny	
+mumkin			możliwy	
+zarur			potrzebny; konieczny	
+albatta			oczywiście; na pewno	
+# === 7 ===
+ahvol			stan; sytuacja	
+bilim			wiedza	
+iş			praca	
+mamlakat			państwo; kraj	
+sörovnoma			ankieta	
+yil			rok	
+açinmoq			żałować	
+atamoq			nazywać	
+buyurmoq			zamawiać; nakazać	
+dam olmoq			odpoczywać	
+qolmoq			zostawać; pozostać	
+rivojlanmoq			rozwijać się	
+ahmoq			głupi; durny	
+baxtli			szczęśliwy	
+bahorgi			wiosenny	
+iliq			ciepły	
+begona			obcy	
+kuzgi			jesienny	
+issiq			gorący; ciepły	
+qisqa			krótki	
+qişki			zimowy	
+yozgi			letni	
+xorijiy			zagraniczny	
+ajoyib			cudowny; niesamowity	
+ertadan söng			pojutrze	
+ertalab			rano	
+keçasi			w nocy	
+kunduzi			w dzień	
+afsus			niestety; szkoda	
+ehtimol			prawdopodobnie; możliwe	
+# === 8 ===
+atrof			okolica	
+ayvon			weranda; taras	
+bahor			wiosna	
+daraxt			drzewo	
+dunyo			świat	
+idiş			naczynia	
+köz			oko; oczy	
+maşğulot			zajęcie	
+nuqta			punkt	
+quyoş			słońce	
+rang			kolor	
+tong			świt; świtanie	
+ustoz			nauczyciel; mentor	
+yiğiliş			zebranie	
+almaştirmoq			wymienić; zamienić	
+intilmоq			starać się	
+örganmoq			uczyć się; studiować	
+örgatmоq			uczyć	
+öylamoq			myśleć	
+öynamoq			grać; tańczyć	
+çalmoq			grać na instrumencie	
+ajoyib			zdumiewający; niezwykły; interesujący; ciekawy; dziwny	
+aniq			konkretny; dokładny; precyzyjny	
+bosiq			spokojny	
+ulkan			duży; wielki	
+xunuk			nieładny	
+yirik			duży; obszerny	
+çiroyli			piękny	
+ba’zan			czasami	
+birdaniga			natychmiast	
+tösatdan			nagle; niespodziewanie	
+yaqinda			niedługo; wkrótce	
+# === 9 ===
+çoyxona			kawiarnia; kawiarnia w stylu orientalnym	
+döstlik			przyjaźń	
+oşxona			kuchnia	
+taşkilot			organizacja	
+örin			miejsce	
+afzal			najlepszy	
+ilmiy			naukowy	
+maşhur			słynny; znany	
+muvaffaqiyatli			skuteczny; udany	
+xalqaro			międzynarodowy	
+oğir			ciężki	
+çaqirmоq			zwać; zapraszać	
+etmoq			dojechać	
+faxrlanmoq			być dumnym	
+işonmoq			wierzyć	
+qönğirоq qilmоq			dzwonić	
+qutlamоq			pogratulować	
+taklif qilmoq			zapraszać	
+yordam bermoq			pomagać	
+xursand bo'lmoq			ucieszyć się	
+tarqаtmоq			rozdawać; rozpowszechniać	
+# === 10 ===
+universitet			uniwersytet	
+dars			lekcja	
+siyosatşunos			politolog	
+şaharça			miasteczko	
+fakultet			wydział	
+dökon			sklep	
+turar joy			internat; akademik	
+yotoqxona			internat; akademik	
+şaroit			warunek	
+boğ			ogród	
+sinov			zaliczenie	
+imtihon			egzamin	
+uçratmoq			spotkać się	
+javob bermoq			odpowiadać	
+özlaştirmoq			przyswoić	
+tugatmoq			zakończyć	
+qaytmоq			wracać	
+siyosiy			polityczny	
+tajribali			doświadczony	
+oldinda			z przodu; naprzód	
+yaqinda			niedawno; ostatnio	
+bilan			z	
+uçun			dla; z okazji	
+orqali			przez; za pomocą	
+qarab			w kierunku; ku	
+# === 11 ===
+aeroport			lotnisko	
+ahоli			mieszkańcy	
+bekat			przystanek	
+bino			budynek	
+haykal			pomnik	
+hokim			burmistrz	
+köça			ulica	
+köprik			most	
+manzil			adres	
+markaz			centrum; ośrodek	
+mavze			kwartał	
+obidalar			pomniki	
+poytaxt			stolica	
+quriliş			budowa	
+anglatmoq			oznaczać	
+ko'maklaşmoq			pomagać	
+oçilmоq			otworzyć się	
+qurmoq			budować	
+saqlamoq			zachowywać; przechowywać	
+sayohat qilmoq			podróżować	
+sotib olmoq			kupić	
+sotmoq			sprzedać	
+uçib kelmoq			przylecieć	
+uçmoq			latać; lecieć	
+ulgurmoq			zdążyć	
+yordamlaşmoq			pomagać	
+aziz			drogi; kochany; cenny	
+bebahо			bezcenny	
+madaniy			kulturalny	
+sevimli			ulubiony; kochany	
+quyidagi			następny	
+toza			czysty	
+tartibli			porządny	
+obodonlaşgan			upiększony	
+yorug'			jasny	
+kabi			w tym	
+içkarisida			wewnątrz	
+piyoda			pieszo	
+taşqari			na zewnątrz	
+ustida			na górze	
+yayov			pieszo	
+yonida			obok	
+# === 12 ===
+bulut			chmura	
+daraxtlar			drzewa	
+döl			miasto	
+iqlim			klimat	
+jala			ulewa	
+kökat			zieleń	
+mevalar			owoce	
+öt-ölan			trawa	
+qоr			śnieg	
+saraton			najgorętszy miesiąc	
+şabada			lekki wiatr	
+şamol			wiatr	
+sovuq			zimny; mroźny	
+xazon fasli			jesień	
+yaproq			liść	
+yoğin-soçin			opady	
+yomğir			deszcz	
+böron			burza; zamieć	
+ayoz			mróz	
+oçiq osmon			bezchmurne niebo	
+tuman			mgła	
+salqin			chłód; świeżość	
+çömilmoq			kąpać się	
+kiyinmоq			ubierać się	
+oşmoq			przekraczać; wzrastać	
+pişmoq			dojrzewać; dojrzec	
+sarğaymoq			żółknąć	
+şamollamoq			zaprzeć się	
