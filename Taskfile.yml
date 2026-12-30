@@ -13,7 +13,7 @@ vars:
   VOCABULARY:
     sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-vocabulary | grep '^...-....$'
   MODELS:
-    sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-models | grep -v -e "_model" -e "_template" -e "arz"
+    sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-models | grep -v -e "_model" -e "_template"
   IME:
     sh: ls {{.ROOT_DIR | toSlash}}/dat/lang-ime | grep -v -e "_model" -e "_template"
   COMP:
@@ -24,13 +24,15 @@ tasks:
   clean:
     desc: Delete generated files
     cmds:
-      - find "{{ .TASKFILE_LOCATION }}/out" -maxdepth 1 -type f -name '*.apkg' -delete
+      - mkdir -p "{{.ROOT_DIR}}/out"
+      - find "{{.ROOT_DIR}}/out" -maxdepth 1 -type f -name '*.apkg' -delete
 
   build:
     desc: Build all packages
     silent: true
     # deps: [clean]
     cmds:
+      - mkdir -p "{{.ROOT_DIR}}/out"
       - for:
           var: VOCABULARY
         task: build-vocabulary
@@ -60,9 +62,6 @@ tasks:
     desc: Build vocabulary
     internal: true
     silent: true
-    preconditions:
-      - sh: test -f 'dat/lang-vocabulary/{{.ITEM}}/flashcard.yml'
-        msg: 'Create a dat/lang-vocabulary/{{.ITEM}}/flashcard.yml file before building vocabulary.'
     cmds:
     - task: build-package
       vars:
@@ -116,6 +115,10 @@ tasks:
     internal: true
     silent: true
     cmd: |
+      if [ ! -f "{{.INFILE}}" ]; then
+        echo "skipped, no project file: {{.INFILE}}"
+        exit 0
+      fi
       echo "$(date '+%Y-%m-%d %H:%M:%S') {{.OUTFILE}} {{.INFILE}}"
       uv run anki-build build ./{{.INFILE}} -o ./{{.OUTFILE}}
     requires:

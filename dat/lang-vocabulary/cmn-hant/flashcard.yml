@@ -24,6 +24,7 @@ model:
       description: Grammar
     - name: Transcription
       template: ../_template/Transcription.txt
+      index: true
       description: Transcription
     - name: Translation
       template: ../_template/Translation.txt
@@ -31,6 +32,7 @@ model:
       description: Translation
     - name: Notes
       template: ../_template/Notes.txt
+      merge: true
       format: markdown
       description: Notes
 

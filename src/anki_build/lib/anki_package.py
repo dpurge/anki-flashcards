@@ -6,15 +6,15 @@ from anki.lang import set_lang
 from anki.collection import (
     Collection,
     # Card,
-    Note,
     # ImportAnkiPackageOptions,
     # ImportAnkiPackageRequest,
-    # ExportAnkiPackageOptions,
+    ExportAnkiPackageOptions,
     # ExportAnkiPackageRequest,
     # DeckIdLimit,
 )
 
-from .reader import read_data
+from .merge import merge_records
+from .reader import read_records, render_record
 
 from anki.errors import (
     DBError,
@@ -22,8 +22,6 @@ from anki.errors import (
 )
 
 # from anki.models import ModelManager
-from anki.exporting import AnkiPackageExporter
-
 from anki.consts import MODEL_STD, MODEL_CLOZE 
 
 class AnkiPackage(object):
@@ -105,8 +103,14 @@ class AnkiPackage(object):
         #     m_name = m.name
         #     print(f'{m_id} - {m_name}')
 
-        exporter = AnkiPackageExporter(self.collection)
-        exporter.exportInto(str(pkg))
+        self.collection.export_anki_package(
+            out_path=str(pkg),
+            options=ExportAnkiPackageOptions(
+                with_scheduling=False,
+                with_deck_configs=False,
+                with_media=True,
+                legacy=True),
+            limit=None)
         return pkg
     
     
@@ -115,6 +119,7 @@ class AnkiPackage(object):
 
         deck_id = self.use_deck(project.deck_name())
         model = self.use_model(project.model())
+        self.import_media(project.media_files())
 
         self.import_notes(
             deck = deck_id,
@@ -187,41 +192,18 @@ class AnkiPackage(object):
         models.save(m)
         return m
     
+    def import_media(self, files) -> None:
+        for f in files:
+            name = self.collection.media.add_file(str(f))
+            if name != f.name:
+                raise Exception(f'Media file was renamed to "{name}", cards cannot reference it as "{f.name}": {f}')
+
     def import_notes(self, deck, model, data, field_type, note_index, merge_fields, field_template):
-        col = self.collection
-        note_name = model['name']
-        for rec, tags in read_data(data, field_type, field_template):
-            note = None
-
-            query = f'deck:"{col.decks.name(deck)}" note:"{note_name}"'
-            for k in note_index:
-                query += f' {k}:'
-                v = rec[k]
-                if v:
-                    query += f'"{v}"'
-
-            notes = col.find_notes(query)
-            if len(notes):
-                note = Note(col=col,id=notes[0])
-                note.load()
-            else:
-                note = col.new_note(model)
-
+        records = read_records(data, field_type)
+        for rec, tags in merge_records(records, note_index, merge_fields):
+            rec = render_record(rec, field_type, field_template)
+            note = self.collection.new_note(model)
             note.tags.extend(tags)
             for k in rec:
-                if not k in merge_fields:
-                    note[k] = rec[k]
-                    continue
-
-                v = [i.strip() for i in note[k].split(';') if i]
-                for i in rec[k].split(';'):
-                    i = i.strip()
-                    if i and not i in v:
-                        v.append(i)
-
-                note[k] = '; '.join(v)
-
-            if note.id:
-                col.update_note(note)
-            else:
-                col.add_note(note, deck)
+                note[k] = rec[k]
+            self.collection.add_note(note, deck)

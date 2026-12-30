@@ -2,6 +2,9 @@ import yaml
 from string import Template
 from pathlib import Path
 
+MEDIA_KINDS = ('audio', 'video', 'image')
+
+
 class AnkiProject(object):
     """Work with Anki project"""
 
@@ -62,3 +65,23 @@ class AnkiProject(object):
     
     def data(self):
         return self.project_data['data']
+
+    def media_files(self):
+        """Files matched by the `audio`, `video` and `image` globs, relative to the project file."""
+        files = {}
+        for kind in MEDIA_KINDS:
+            for pattern in self.project_data.get(kind) or []:
+                matches = sorted(f for f in self.basedir.glob(pattern) if f.is_file())
+                if not matches:
+                    raise Exception(f'No {kind} file matches "{pattern}" in: {self.basedir.absolute()}')
+                for f in matches:
+                    files[f.resolve()] = f
+
+        # The media folder is flat, so two files with one name would overwrite or rename each other
+        by_name = {}
+        for f in files.values():
+            other = by_name.setdefault(f.name, f)
+            if other.resolve() != f.resolve():
+                raise Exception(f'Media files must have unique names: {other} and {f}')
+
+        return sorted(files.values())
