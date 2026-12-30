@@ -1,406 +1,971 @@
 Phrase	Grammar	Transcription	Translation	Notes
 # === 1 ===
-alıştırma			ćwiczenie	
-askı			wieszak	
-avize			żyrandol	
-bank			ławka	
-bir			jeden; jakiś	
-birinci			pierwszy	
-çanta			teczka; torba	
-çevirmek			tłumaczyć	
-ders			lekcja	
-dilbilgisi			gramatyka	
-döşeme			podłoga	
-duvar			ściana	
-işte			oto	
-kâğıt			papier	
-kalem			długopis; ołówek	
-kapı			drzwi	
-karatahta			tablica	
-kitap			książka	
-kürsü			katedra	
-lamba			lampa	
-levha			obraz	słowo przestarzałe
-masa			stół	
-oda			pokój; izba	
-pencere			okno	
-perde			zasłonka	
-silgi			gumka do ścierania	
-sözlük			słownik	
-sünger			gąbka	
-tablo			obraz	
-tavan			sufit	
-tebeşir			kreda	
-Türkçe			język turecki	
+alıştırma	N		ćwiczenie	
+askı	N		wieszak	
+avize	N		żyrandol	
+bank	N		ławka	
+bir	Num		jeden; jakiś	
+birinci	Num		pierwszy	
+çanta	N		torba; сумка	
+çevirmek	V		tłumaczyć; przekładać	
+ders	N		lekcja; zajęcia	
+dilbilgisi	N		gramatyka	
+döşeme	N		podłoga	
+duvar	N		ściana	
+işte	Part		oto; proszę bardzo	
+kâğıt	N		papier	
+kalem	N		długopis; ołówek	
+kapı	N		drzwi; brama	
+karatahta	N		tablica	
+kitap	N		książka	
+kürsü	N		trybuna; mównica; katedra	
+lamba	N		żarówka; lampa	
+levha	N		obraz	
+masa	N		stół	
+oda	N		pokój	
+pencere	N		okno	
+perde	N		firana; zasłona	
+silgi	N		gumka	
+sözlük	N		słownik	
+sünger	N		gąbka	
+tablo	N		obraz; panorama	
+tavan	N		sufit	
+tebeşir	N		kreda	
+Türkçe	N		turecki	
 # === 2 ===
-almak			brać	
-armut			grusza	
-at			koń	
-atmak			rzucać	
-ayna			lustro	
-beslemek			karmić	
-çekiç			młotek	
-çöp			śmieci	
-da / de			także; też	
-defter			zeszyt	
-dolap			szafa	
-elma			jabłko	
-göz			oko	
-iki			dwa	
-ikinci			drugi	
-ilâç			lekarstwo	
-kalıp			szblon; forma; model	
-karga			wrona	
-kebap			kebab	
-kilit			zamek	
-kitapçı			księgarz; sprzedawca książek	
-küpe			kolczyk	
-mandal			szpilka	
-mektup			list	
-oymak			żłobić	
-radyo			radio	
-salmak			puszczać	
-sandalye			krzesło	
-saymak			liczyć	
-sepet			koszyk	
-sincap			wiewiórka	
-soymak			obierać; rozbierać	
-telefon			telefon	
-televizyon			telewizor	
-teyp			magnetofon	
-tıkaç			korek	
-top			piłka	
-vermek			dawać	
+almak	V		brać; kupować; wydepilować	
+armut	N		gruszka	
+at	N		koń	
+atmak	V		rzucać; porzucać; odrzucać	
+ayna	N		lustro; zwierciadło	
+beslemek	V		karmić; żywić	
+çekiç	N		młotek	
+çöp	N		śmieci; odpady	
+da / de	Part		również; też	
+defter	N		zeszyt; notatnik	
+dolap	N		szafa	
+elma	N		jabłko	
+göz	N		oko	
+iki	Num		dwa	
+ikinci	Num		drugi	
+ilâç	N		lek; lekarstwo	
+kalıp	N		szablon; forma; model; odlew	
+karga	N		kruk	
+kebap	N		kebab	
+kilit	N		zamek	
+kitapçı	N		księgarz	
+küpe	N		kolczyk	
+mandal	N		szpilka; spinacz	
+mektup	N		list	
+oymak	V		plemię; wydrążać	
+radyo	N		radio	
+salmak	V		puszczać; wypuszczać; odpuszczać; zaniedbywać	
+sandalye	N		krzesło	
+saymak	V		liczyć; szanować; uwzględniać	
+sepet	N		kosz	
+sincap	N		wiewiórka	
+soymak	V		obierać; rozbierać; oskórować	
+telefon	N		telefon	
+televizyon	N		telewizor	
+teyp	N		radio samochodowe	
+tıkaç	N		zatyczka; korek	
+top	N		piłka; kula	
+vermek	V		dawać; płacić	
 # === 3 ===
-anıt			pomnik	
-balık			ryba	
-bıçak			nóż	
-biçmek			ciąć; kroić	
-bilezik			bransoletka	
-bu			ten; ta; to; ci	
-bütün			cały; wszystek	
-çilek			trustawka	
-dokuz			dziewięć	
-ekmek			chleb	
-elek			sito	
-(bir şeyi) getirmek			przynosić	
-(birini, bir şeyi) göstermek			pokazywać	
-götürmek			odnosić	
-hazır			gotowy	
-hazine			zapas; skład	
-kapak			przykrywka	
-kaşık			łyżka	
-kelebek			motyl	
-kelime			słowo	
-kızak			sanie	
-kullanmak			używać	
-makas			nożyce	
-mektep			szkoła	
-o			tamten; tamta; tamto; tamci	
-ok			strzała	
-okul			szkoła	
-ölçmek			mierzyć	
-peynir			ser	
-sokak			ulica	
-şu			tamten tam; tamta tam; tamto tam; tamci tam	
-tabak			talerz	
-tamamlamak			uzupełniać	
-tarak			grzebień	
-tekerlek			koło	
-tutmak			trzymać	
-tümce			zdanie	gram.
-üçüncü			trzeci	
-yaprak			arkusz	
-yelek			kamizelka	
-yumak			kłębek	
-yük			ładunek	
-yüzük			pierścień	
+anıt	N		pomnik	
+balık	N		ryba	
+bıçak	N		nóż	
+biçmek	V		ciąć; kroić	
+bilezik	N		bransoletka	
+bu	Pron		ten; ta; to; te	
+bütün	Adj		cały; wszystko	
+çilek	N		truskawka	
+dokuz	Num		dziewięć	
+ekmek	N		chleb	
+elek	N		sito	
+getirmek	V		przynosić	
+göstermek	V		pokazywać; demonstrować	
+götürmek	V		zabrać; nieść; transportować	
+hazır	Adj		gotowy	
+hazine	N		skarb	
+kapak	N		wieko; okładka; korek; kran	
+kaşık	N		łyżka	
+kelebek	N		motyl	
+kelime	N		słowo	
+kızak	N		sanki	
+kullanmak	V		używać; stosować	
+makas	N		nożyczki	
+mektep	N		szkoła	
+o	Pron		tamten; tamta; to; te	
+ok	N		strzała	
+okul	N		szkoła	
+ölçmek	V		mierzyć; oceniać	
+peynir	N		ser	
+sokak	N		ulica	
+şu	Pron		ten; ta; to	
+tabak	N		talerz	
+tamamlamak	V		dokończyć; uzupełniać	
+tarak	N		grzebień	
+tekerlek	N		koło	
+tutmak	V		trzymać; łapać; zatrzymywać	
+tümce	N		zdanie	
+üçüncü	Num		trzeci	
+yaprak	N		liść	
+yelek	N		kamizelka	
+yumak	N		kłębek	
+yük	N		ładunek; ciężar	
+yüzük	N		pierścień; obrączka	
 # === 4 ===
-ağaç			drzewo	
-akraba			krewny	
-alışveriş etmek			zajmować się handlem	
-amca			wujek ze strony ojca	
-avlu			podwórze	
-baba			ojciec	
-bardak			szklanka	
-baş			głowa	
-başak			kłos	
-çakmak			zapalniczka	
-çiçek			kwiat	
-değil			nie	
-değnek			kij; pałka	
-dost			przyjaciel	
-dördüncü			czwarty	
-ekmek			chleb	
-el			ręka	
-erkek			mężczyzna	
-ev			dom	
-evet			tak	
-havlu			ręcznik	
-hayır			nie	
-için			dla	
-içmek			pić	
-ile			z; razem z	
-iyi			dobry; dobrze	
-kabak			dynia	
-kadın			kobieta	
-kayak			narty	
-kız			dziewczynka; córka	
-kutu			pudełko	
-oğlan			chłopiec	
-öğrenci			uczeń; student	
-öğretmen			nauczyciel; wykładowca	
-sinek			mucha	
-toprak			ziemia	
-uçak			samolot	
-yarı			połowa	
-yemek			jedzenie; jeść	
+ağaç	N		drzewo	
+akraba	N		krewny	
+alışveriş etmek	V		robić zakupy; kupować	
+amca	N		stryj; wujek	
+avlu	N		dziedziniec; podwórze	
+baba	N		ojciec; tato	
+bardak	N		szklanka	
+baş	N		głowa; początek; wierzchołek	
+başak	N		kłos; Panna	
+çakmak	N		zapalniczka	
+çiçek	N		kwiat	
+değil	Part		nie	
+değnek	N		kij; laska; patyk	
+dost	N		przyjaciel; druh	
+dördüncü	Adj		czwarty	
+ekmek	N		chleb	
+el	N		ręka	
+erkek	N		mężczyzna; samiec	
+ev	N		dom	
+evet	Intj		tak	
+havlu	N		ręcznik	
+hayır	Part		nie	
+için	Prep		dla; ради; z powodu	
+içmek	V		pić	
+ile	Prep		z; o	
+iyi	Adj		dobry; dobrze	
+kabak	N		cukinia; dynia; łysy	
+kadın	N		kobieta	
+kayak	N		narta	
+kız	N		dziewczynka; córka	
+kutu	N		pudełko; pochwa	
+oğlan	N		chłopiec; chłopak	
+öğrenci	N		student; żak	
+öğretmen	N		nauczyciel; pedagog	
+sinek	N		mucha	
+toprak	N		ziemia; kraj	
+uçak	N		samolot	
+yarım	Adj		połowa; pół	
+yemek	N		jeść; posiłek; jedzenie	
 # === 5 ===
-ak			biały	
-alçak			niski	
-ayak			noga	
-beş			pięć	
-beşinci			piąty	
-beyaz			biały	
-büyük			duży	
-çirkin			brzydki	
-çok			bardzo	
-dağ			góra	
-dar			waski	
-dört			cztery	
-fena			zły	
-geniş			szeroki	
-göre			zgodnie	
-gözsüz			bezoki	
-güzel			piękny	
-ıssız			bezludny; niezamieszkały	
-ince			cienki	
-kahverengi			brązowy	
-kalın			gruby	
-kara			czarny	
-kırmızı			czerwony	
-kısa			krótki	
-kör			ślepy	
-kötü			zły	
-küçük			mały	
-mavi			niebieski	
-nasıl			jaki	
-ne			co	
-sanmak			myśleć; sądzić; być zdania	
-sarı			żółty	
-sarışın			blond; białowłosy	
-siyah			czarny	
-tül			tiul	
-tül perde			firanka	
-uzatmak			wyciągać	
-uzun			długi	
-ve			i	
-yorgan			kołdra	
-yeşil			zielony	
-yüksek			wysoki	
+ak	Adj		biały	
+alçak	Adj		niski; niemoralny	
+ayak	N		stopa; noga	
+beş	Num		pięć	
+beşinci	Adj		piąty	
+beyaz	Adj		biały	
+büyük	Adj		duży; wielki	
+çirkin	Adj		brzydki; szpetny	
+çok	Adv		bardzo; wiele; dużo; zbyt	
+dağ	N		góra	
+dar	Adj		wąski	
+dört	Num		cztery	
+fena	Adj		zły; chory	
+geniş	Adj		szeroki; obszerny	
+göre	Prep		według; zgodnie z	
+gözsüz	Adj		bezoki	
+güzel	Adj		piękny; ładny	
+ıssız	Adj		bezludny; opuszczony	
+ince	Adj		cienki; uprzejmy	
+kahverengi	Adj		brązowy; kawny	
+kalın	Adj		gruby; gęsty	
+kara	Adj		czarny; ciemny	
+kırmızı	Adj		czerwony	
+kısa	Adj		krótki	
+kör	Adj		ślepy; tępy; niedbały	
+kötü	Adj		zły	
+küçük	Adj		mały; niewielki	
+mavi	Adj		niebieski; błękitny	
+nasıl	Adv		jak	
+ne	Pron		co; cóż	
+sanmak	V		uważać; myśleć; zakładać	
+sarı	Adj		żółty; blady	
+sarışın	Adj		blond; blondynka	
+siyah	Adj		czarny	
+tül	N		tiul	
+uzatmak	V		wydłużać; przeciągać	
+uzun	Adj		długi; wysoki	
+ve	Conj		i	
+yorgan	N		kołdra	
+yeşil	Adj		zielony	
+yüksek	Adj		wysoki	
 # === 6 ===
-adam			człowiek; mężczyzna	
-altıncı			szósty	
-arkadaş			towarzysz	
-başka			drugi; inny; oprócz	
-beş			pięć	
-berber			fryzjer	
-biz			my	
-bura			to miejsce	
-burada			tutaj	
-cevap vermek			odpowiadać	
-çiftçi			rolnik	
-dersane			audytorium; sala wykładowa	
-doktor			lekarz	
-genç			młody; młody człowiek	
-genç kız			młoda dziewczyna	
-genç oğlan			młody chłopak	rzadko
-hasta			chory	
-ihtiyar			stary; w podeszłym wieku	
-insan			człowiek	
-iş			praca	
-işçi			robotnik	
-kim			kto	
-köy			wieś	
-köylü			wieśniak	
-kuaför			fryzjer	
-memur			urzędnik	
-mühendis			inżynier	
-nere			jakie miejsce	
-o			on; ona; ono	
-onlar			oni	
-ora			tamto miejsce	
-orada			tam	
-pilot			lotnik; pilot	
-sağlıklı			zdrowy	
-sen			ty	
-siz			wy	
-soru			pytanie	
-şehir			miasto	
-şehirli			mieszczanin; mieszkaniec miasta	
-şura			tamto miejsce	
-şurada			o tam	
-terzi			krawiec	
-üniversite			uniwersytet	
-yoksa			być może	
+adam	N		człowiek; mężczyzna	
+altıncı	Num		szósty	
+arkadaş	N		przyjaciel; kolega; towarzysz	
+başka	Adj		inny; odmienny; jeszcze	
+Belgin	N		Belgin	
+beş	Num		pięć	
+berber	N		fryzjer; golarz	
+biz	Pron		my	
+bura	Pron		tutaj	
+burada	Adv		tu; tutaj	
+cevap vermek	V		odpowiadać	
+çiftçi	N		rolnik; farmer	
+dersane	N		audytorium	
+doktor	N		lekarz	
+Emel	N		Emel	
+Erol	N		Erol	
+Fahri	N		Fahri	
+genç	Adj		młody	
+genç kız	N		dziewczyna	
+genç oğlan	N		młody chłopak; chłopak	
+hasta	Adj		chory	
+ihtiyar	Adj		stary; leciwy	
+insan	N		człowiek	
+iş	N		praca; sprawa	
+işçi	N		pracownik; robotnik	
+kim	Pron		kto	
+köy	N		wieś; osada	
+köylü	N		chłop; wieśniak	
+kuaför	N		fryzjer	
+memur	N		urzędnik; pracownik państwowy	
+mühendis	N		inżynier	
+Necla	N		Nedżla	
+nere	Pron		gdzie	
+o	Pron		on; ona; ono	
+onlar	Pron		oni	
+ora	Pron		tam	
+orada	Adv		tam	
+pilot	N		pilot; kierowca rajdowy	
+sağlıklı	Adj		zdrowy	
+sen	Pron		ty	
+siz	Pron		ty; wy	
+soru	N		pytanie	
+şehir	N		miasto	
+şehirli	Adj		mieszczanin; mieszkaniec miasta	
+şura	Pron		tamto miejsce; tutaj	
+şurada	Adv		tutaj; tam	
+terzi	N		krawiec	
+üniversite	N		uniwersytet	
+Yusuf	N		Józef	
+yoksa	Conj		może; w przeciwnym razie	
 # === 7 ===
-abla			starsza siostra	
-açık			jasny	o kolorze
-ad			imię	
-aile			rodzina	
-ama			a; ale	
-amma			a; ale; jednak	
-Ankara			Ankara	
-anne			matka	
-aydınlık			światło; jasny	
-baba			ojciec	
-bahçe			ogród; sad	
-bekâr			kawaler; panna	
-çocuk			dziecko	
-çok			dużo	
-demek			to znaczy	
-doğumlu			urodzony	
-edebiyat			literatura	
-emekli			emeryt	
-eş			małżonek; małżonka	
-evli			żonaty; zamężna	
-fakülte			fakultet	
-faydalı			pożyteczny; przydatny	
-güneşli			słoneczny	
-isim			imię	
-İstanbul			Stambuł	
-kardeş			brat; siostra	
-kat			piętro	
-kimse			ktoś; ktokolwiek; nikt	
-kitaplık			biblioteka	
-koyu			ciemny	o kolorze
-lise			liceum	
-lütfen			proszę	
-mezun			absolwent	
-mutfak			kuchnia	
-oğul			syn	
-sağ			żywy	
-sınıf			kurs; klasa	
-soyadı			nazwisko	
-tanıtmak			przedstawić; zapoznać	
-Üsküdar			Uskudar	dzielnica Stambułu
-var			jest; znajduje się	
-yaşlı			w podeszłym wieku	
-yatak			pościel; łóżko	
-yedinci			siódmy	
-yeni			nowy	
-yerli			miejscowy; lokalny	
-yok			nie ma	
-Allah’a şükür!			Dzięki Bogu!	
-birbirine bağlı			oddani sobie wzajemnie	
-Cumhuriyet Lisesi			liceum imienia Republiki	
-Edebiyat Bölümü (lisede)			wydział literatury	w liceum
-Edebiyat Fakültesi			fakultet humanistyczny	
-emekli memur			urzędnik na emeryturze	
-Fen-Edebiyat Fakültesi			fakultet przyrodniczo-humanistyczny	
-Hamdolsun!			Chwała Bogu!	
-İstanbul Üniversitesi			Uniwersystet Stambulski	
-Lütfen kendinizi tanıtınız!			Proszę się przedstawić!	
-Marmara Üniversitesi			Uniwersytet Marmara	w Stambule
-Oturuyor			mieszka	
-Şeytan kulağına kurşun!			Oby nie zapeszyć!	
-şu anda			obecnie; w tej chwili	
-Tarih Bölümü			departament historii	
-tarih öğretmeni			nauczyciel historii	
-Türk Dili ve Edebiyatı Bölümü			departament filologii tureckiej	
+abla	N		starsza siostra	
+açık	Adj		jasny; oczywisty; otwarty; lekki	
+ad	N		imię	
+aile	N		rodzina	
+ama, amma	Conj		ale; lecz; jednak	
+Ankara	N		Ankara	
+anne	N		matka	
+aydınlık	Adj		jasny; lekki; światło	
+Ayhan	N		Ajhan	
+baba	N		ojciec; słup	
+bahçe	N		ogród	
+bekâr	Adj		kawaler; niezamężny	
+çocuk	N		dziecko	
+çok	Adv		bardzo; dużo; wiele; za dużo	
+demek	V		znaczyć	
+doğumlu	Adj		urodzony	
+edebiyat	N		literatura	
+emekli	Adj		emeryt	
+eş	N		małżonek; mąż; żona	
+evli	Adj		żonaty; zamężna	
+fakülte	N		wydział	
+faydalı	Adj		pożyteczny; przydatny; korzystny	
+güneşli	Adj		słoneczny	
+isim	N		imię; nazwa; rzeczownik	
+İstanbul	N		Stambuł	
+kardeş	N		brat; siostra	
+kat	N		piętro; kondygnacja	
+kimse	Pron		nikt; ktoś	
+kitaplık	N		regał; biblioteczka	
+Korkmaz	N		Korkmaz	
+koyu	Adj		ciemny; gęsty	
+lise	N		liceum	
+lütfen	Part		proszę	
+Mehmet	N		Mehmet	
+mezun	N		absolwent; dyplomant	
+mutfak	N		kuchnia	
+oğul	N		syn	
+sağ	Adj		żywy; zdrowy; prawy	
+sınıf			klasa; kurs	
+soyadı	N		nazwisko	
+tanıtmak	V		przedstawiać; zapoznać	
+Tutkun	N		pasja; namiętność; żądza	
+Üsküdar	N		Üsküdar	
+var	V		jest; ma	
+Yasemin	N		jaśmin	
+yaşlı	Adj		stary; leciwy	
+yatak	N		łóżko	
+yedinci	Num		siódmy	
+yeni	Adj		nowy; świeży	
+yerli	Adj		miejscowy; rodzimy	
+yok	Part		nie ma; nie istnieje	
 # === 8 ===
-Adana'lı			Adanańczyk	mieszkaniec Adany
-Ahmet			Ahmet	imię męskie
-altı			sześć	
-ayrı			oddzielny	
-bey			pan	
-bina			budynek	
-birer			pojedyńczo	
-birkaç			kilka	
-bugün			dzisiaj	
-buralı			lokalny	
-cumartesi			sobota	
-çeşitli			różnorodny	
-dekanlık			dziekanat	
-diğer			inny	
-eski			starożytny	
-gün			dzień	
-günaydın			dzień dobry	
-her			każdy	
-Kadir			Kadir	imię męskie
-kafeterya			kafeteria	
-karanlık			ciemność	
-kıyı			brzeg	
-kütüphane			biblioteka	
-merdiven			schody	
-nehir			rzeka	
-nereli			skąd pochodzący?	
-on iki			dwanaście	
-pazar			niedziela	
-saat			godzina	
-sağda			po prawej stronie	
-sekizinci			ósmy	
-solda			po lewej stronie	
-taraf			strona; część	
-tatil			wolny od pracy	
-teşekkür			wdzięczność	
-üniversiteli			student uniwersytetu	
-vestiyer			garderoba	
-yani			to znaczy	
-yarın			jutro	
-yer			miejsce	
-yine			znowu	
+Adanalı	N		mieszkaniec Adany; pochodzący z Adany	
+Ahmet	N		Ahmet	
+altı	Num		sześć	
+ayrı	Adj		odrębny; oddzielny; różny	
+bey	N		pan; dżentelmen	
+bina	N		budynek	
+birer	Num		po jednym	
+birkaç	Num		kilka	
+bugün	Adv		dzisiaj; dziś	
+buralı	Adj		miejscowy; stamtąd	
+cumartesi	N		sobota	
+çeşitli	Adj		różny; rozmaity; zróżnicowany; różnorodny	
+dekanlık	N		dekanat	
+diğer	Adj		inny	
+eski	Adj		stary; starożytny	
+gün	N		dzień	
+günaydın	Intj		dzień dobry	
+her	Adj		każdy	
+Kadir	N		Kadir; jasność	
+kafeterya	N		kawiarnia	
+karanlık	N		ciemność; mrok	
+kıyı	N		brzeg; wybrzeże	
+kütüphane	N		biblioteka	
+merdiven	N		schody; drabina	
+nehir	N		rzeka	
+nereli	Adj		skąd pochodzi; z jakiego miejsca	
+on iki	Num		dwanaście	
+pazar	N		niedziela; bazar; targ	
+saat	N		godzina; zegar; czas	
+sağda	Adv		po prawej stronie; z prawej strony	
+sekizinci	Adj		ósmy	
+solda	Adv		po lewej stronie	
+taraf	N		strona; część; stronnictwo	
+tatil	N		urlop; wczasy; przerwa; odpoczynek	
+teşekkür	N		podziękowanie	
+üniversiteli	Adj		student uniwersytetu	
+vestiyer	N		garderoba	
+yani	Part		to znaczy; innymi słowy	
+yarın	Adv		jutro	
+yer	N		miejsce; ziemia	
+yine	Adv		ponownie; znowu	
 # === 9 ===
-asistanı			asystent	
-aynı			taki sam	
-başkan			naczelnik	
-başlıca			głównie	
-bayram			święto	
-bazı			niejaki	
-beraber			razem	
-bir şey			coś	
-biri(si)			ktoś	
-birlikte			razem	
-bölüm başkanı			szef działu	
-bunun için			dlatego	
-bütün			wszystko	
-çünkü			dlatego że	
-değişik			różne	
-doçent			docent	
-doğu			wschód	
-dokuzuncu			dziewiąty	
-dolu			pełny	
-ekim			październik	
-filoloji			filologia	
-hafta			tydzień	
-hafta sonu			weekend	
-için			dla; za; na	
-ihtisas			specjalizacja	
-(bir) ihtisaslı			mający (pewną) specjalność	
-imtihan			egzamin	
-kahvaltı			śniadanie	
-kahve			kawa	
-kanape			kanapa	
-(bir) kimse			ktoś	
-merhaba(lar)			dzień dobry	
-mobilya			meble	
-on bir			jedenaście	
-öğrenim			nauka	
-profesör			profesor	
-renk			kolor	
-sayı			ilość	
-sınav			egzamin	
-söylemek			mówić	
-süre			okres	
-şimdi			teraz	
-şimdilik			obecnie; tym razem	
-tatil			dzień wolny; urlop	
-tören			uroczystość	
-tüm			wszyscy	
-Türk			Turek	
-uzmanlık			specjalność	
-vakit			czas	
-veya			albo	
-yalnız			tylko; ale	
-yedi			siedem	
-yıl			rok	
+asistan	N		asystent; pomocnik	
+aynı	Adj		taki sam; identyczny	
+başkan	N		burmistrz; prezes; prezydent	
+başlıca	Adj		głównie	
+bayram	N		święto; uroczystość	
+bazı	Adj		niektóry	
+beraber	Adv		razem	
+bir şey	Pron		coś	
+biri(si)	Pron		ktoś; jeden z	
+birlikte	Adv		razem; wspólnie	
+bölüm başkanı	N		kierownik wydziału	
+bunun için	Prep		dlatego; w tym celu	
+bütün	Adj		cały; wszystkie; całość	
+çünkü	Conj		bo; dlatego że	
+değişik	Adj		różny; odrębny	
+doçent	N		docent	
+doğu	N		wschód	
+dokuzuncu	Adj		dziewiąty	
+dolu	Adj		pełny; grad	
+ekim	N		październik	
+filoloji	N		filologia	
+hafta	N		tydzień	
+hafta sonu	N		weekend	
+için	Prep		dla; za; w	
+ihtisas	N		specjalizacja	
+ihtisaslı	Adj		wyspecjalizowany; kompetentny	
+iduna			specjalność	
+imtihan	N		egzamin	
+kahvaltı	N		śniadanie	
+kahve	N		kawa	
+kanape	N		kanapa	
+kimse	Pron		nikt; ktoś	
+merhaba(lar)	Intj		cześć; witaj	
+mobilya	N		mebel	
+on bir	Num		jedenaście	
+öğrenim	N		nauka; studiowanie	
+profesör	N		profesor	
+renk	N		kolor	
+sayı	N		liczba; wydanie	
+sınav	N		egzamin	
+söylemek	V		powiedzieć; śpiewać	
+süre	N		okres; czas trwania	
+şimdi	Adv		teraz; obecnie	
+şimdilik	Adv		na razie; obecnie	
+tatil	N		urlop; wakacje; przerwa; odpoczynek	
+tören	N		ceremonia; uroczystość	
+tüm	Adj		cały; wszystkie	
+Türk	N		Turek	
+uzmanlık	N		specjalizacja	
+vakit	N		czas; pora	
+veya	Conj		albo; lub	
+yalnız	Adj		sam; tylko; jedynie	
+yedi	Num		siedem	
+yıl	N		rok	
+# === 10 ===
+adım	N		krok; imię	
+adlı	Adj		nazwany	
+akşam	N		wieczór	
+ailece	Adv		całą rodziną	
+aleykümselâm	Intj		i wam	
+Antalya	N		Antalya	
+aramak	V		szukać; dzwonić	
+az	Adj		mało	
+baştan	Adv		od początku; od nowa	
+bırakmak	V		opuszczać; porzucać; odkładać	
+binmek	V		wsiadać; jeździć	
+biraz	Adv		trochę	
+böyle	Adv		tak; w ten sposób	
+cevaplamak	V		odpowiadać	
+çıkarmak	V		usuwać; odejmować; zdejmować	
+çökmek	V		klęczeć; runąć; upadać	
+daha	Adv		jeszcze; bardziej; nadal	
+demek	Part		znaczy; mówić	
+demek	Part		znaczy; mówić	
+derhal	Adv		natychmiast; bezzwłocznie	
+durak	N		przystanek; stacja	
+dün	Adv		wczoraj	
+fevkalâde	Adj		niezwykły; wyjątkowy	
+geçmek	V		przechodzić; mijać	
+gelmek	V		przychodzić; przybywać	
+girmek	V		wejść	
+gitmek	V		iść; wyjeżdżać	
+(birini, bir şey(i)) görmek	V		widzieć; spotykać się	
+içeri	Adv		do środka; wewnątrz	
+ile	Prep		z	
+ileri	Adv		naprzód; do przodu	
+inmek	V		schodzić; wysiadać	
+istemek	V		chcieć; prosić	
+karşısında	Prep		przed; naprzeciwko	
+karşılaşma	N		spotkanie; starcie	
+lâzım	Adj		potrzebny; konieczny	
+lira	N		lira	
+mağaza	N		sklep	
+meydan	N		plac; arena	
+Mustafa	N		Mustafa	
+on	Num		dziesięć	
+on üç	Num		trzynaście	
+onuncu	Num		dziesiąty	
+ödemek	V		płacić; zapłacić	
+önce	Adv		najpierw; wcześniej	
+para	N		pieniądze	
+peki	Part		dobrze; jasne	
+sabah	N		rano; poranek	
+sarmak	V		owijać; bandażować; otaczać; zakrywać	
+sevinmek	V		cieszyć się	
+sonra	Adv		potem; później	
+sormak	V		pytać; zapytać; ssać	
+tan	N		świt; zaranie; zorza	
+taşıt	N		pojazd	
+teşekkür etmek	V		dziękować	
+troleybüs	N		trolejbus	
+tükenmek	V		kończyć się; wyczerpywać się; znikać	
+uğramak	V		zatrzymywać się; odwiedzać; spotykać	
+üstümde	Prep		przy mnie; ze mną	
+yaklaşmak	V		podjeżdżać; podchodzić	
+yalnız	Adj		samotny; sam	
+yatmak	V		kłaść się; spać	
+yeterli	Adj		wystarczający; dostateczny	
+yollanmak	V		być wysłanym; kierować się	
+yönelmek	V		kierować się; zmierzać	
+yürümek	V		chodzić; poruszać się	
+# === 11 ===
+arka	N		tył; plecy	
+ayırmak	V		oddzielać; rozdzielać	
+bağlamak	V		wiązać; łączyć; przywiązywać; przypinać	
+bölmek	V		dzielić; rozdzielać	
+böylece	Adv		w ten sposób; tak; zatem	
+cuma	N		piątek	
+çakmak	V		zapalniczka; przygwoździć; zauważyć	
+çalışmak	V		pracować; studiować	
+çarşamba	N		środa	
+çökmek	V		klęczeć; runąć	
+dakika	N		minuta	
+değişiklik	N		zmiana; różnica	
+dikmek	V		szyć; sadzić	
+dip	N		dno; podstawa	
+dönem	N		okres; era	
+elbise	N		sukienka; ubranie	
+elli	Num		pięćdziesiąt	
+etrafını kazmak	V		kopać wokół; okopywać	
+fidan	N		sadzonka; wyrostek	
+geçirmek	V		spędzać; przechodzić	
+hak vermek	V		mieć rację; przyznawać rację	
+hangi	Pron		który	
+haydi	Intj		no dalej; chodź; śmiało; weź	
+hazırlamak	V		przygotować; gotować	
+her vakit	Adv		zawsze	
+iç	N		wnętrze; wnętrzności	
+kaldırmak	V		podnosić; znosić; usuwać; budzić	
+kalıntı	N		resztka; pozostałość	
+kaz	N		gęś; jedwab	
+kazık	N		kołek	
+kazmak	V		kopać; wykopywać	
+kesim	N		odcinek; fragment	
+kırk	Num		czterdzieści	
+kap kacak	N		naczynia; sprzęt kuchenny	
+memnun	Adj		zadowolony; wdzięczny; rad	
+memnun etmek	V		cieszyć; sprawiać przyjemność	
+metre kare	N		metr kwadratowy	
+meyve	N		owoc	
+musibet	N		nieszczęście; bieda	
+nasihat	N		rada; wskazówka	
+niçin	Adv		dlaczego; czemu; po co	
+okumak	V		czytać; studiować	
+oyun	N		gra; sztuka; zabawa	
+pazartesi	N		poniedziałek	
+perşembe	N		czwartek	
+saha	N		pole; plac	
+salı	N		wtorek	
+sap	N		łodyga; trzonek	
+sebze	N		warzywo	
+seksen	Num		osiemdziesiąt	
+serçe	N		wróbel	
+takım	N		zestaw; drużyna; ekipa	
+yapmak	V		robić; wykonywać	
+yer almak	V		znajdować się; być	
+yetiştirmek	V		wychowywać; sadzić	
+yirmi	Num		dwadzieścia	
+yol	N		droga; ścieżka; sposób	
+yukarı	Adv		na górze; w górę	
+# === 12 ===
+akmak	V		przepływać; przeciekać	
+altında	Prep		pod	
+arkasında	Prep		za	
+asmak	V		wieszać; rozwieszać	
+atlatmak	V		uniknąć; pozbyć się	
+ayrılmak	V		opuszczać; rozstawać się; oddzielać	
+bahçe	N		ogród	
+bakmak	V		patrzeć; oglądać; zajrzeć; szukać; dbać; zwracać uwagę	
+baş	N		głowa; początek; wierzchołek	
+bilmek	V		wiedzieć; rozumieć	
+bir şey	Pron		coś; cosik	
+buzağı	N		cielę	
+cübbe	N		dżubbe; manto	
+çekiş	N		napięcie; ciągnięcie	
+çekmek	V		ciągnąć; przyciągać; znosić	
+delik deşik	Adj		podziurawiony	
+devirmek	V		przewracać; obalać; zwalać	
+dönmek	V		wracać; obracać się	
+gayri	Adv		teraz; już	
+geç	Adj		późny; późno	
+girmek	V		wejść; dostawać się	
+hafta	N		tydzień	
+hava	N		powietrze; pogoda	
+hırsız	N		złodziej	
+hoca	N		nauczyciel; profesor	
+içinde	Prep		w; wewnątrz	
+iri yarı	Adj		rosły; krępy	
+kaldırmak	V		usuwać; znosić; podnosić; budzić	
+karı	N		żona	
+kaymak	V		ślizgać się; kajmak	
+kurumak	V		schnąć; wysychać	
+maazallah	Intj		niech Bóg broni	
+meslek	N		profesja; zawód	
+öküz	N		byk; wół	
+ölü	Adj		martwy; zmarły	
+saç	N		włos; włosy	
+sakınmak	V		ostrzegać się; uważać	
+su	N		woda; sok	
+tutmak	V		zatrudniać; wynajmować; trzymać	
+yaşamak	V		żyć; istnieć	
+yatak odası	N		sypialnia	
+yavaş	Adj		powolny; spokojny; łagodny	
+yay	N		łuk	
+yemek odası	N		jadalnia	
+yer	N		ziemia; miejsce	
+yıkamak	V		myć; prać	
+yolmak	V		wyrywać; wydzierać; oskubywać	
+zemin	N		ziemia; grunt; podłoże	
+# === 13 ===
+ağa	N		pan; właściciel; szef	
+an	N		chwila; moment	
+Ankaralı	N		mieszkaniec Ankary; pochodzący z Ankary	
+anons etmek	V		ogłaszać	
+ara	N		przestrzeń; przerwa	
+arasında	Prep		między	
+atıştırmak	V		przekąsić	
+atkı	N		szalik; chusta	
+ayaküstü	Adv		pochopnie; na szybko	
+azar	N		uprzedzenie; potępienie	
+başarılı	Adj		udany; pomyślny	
+başkent	N		stolica	
+beklemek	V		czekać; spodziewać się	
+bir buçuk	Num		półtora	
+biri çeyrek geçe			kwadrant po drugiej	
+boş	Adj		pusty; wolny; dostępny	
+branş	N		specjalizacja	
+buçuk	N		połowa	
+buluşmak	V		spotykać; spotkać	
+çok yönlü	Adj		wielostronny; wszechstronny	
+değerlendirmek	V		oceniać	
+ders çalışmak	V		robić lekcje; uczyć się	
+derslere girmemezlik	N		nieobecność na lekcjach; opuszczanie zajęć	
+etmemek	V		nie opuszczać lekcji; lekcje	
+ders(ler)(i) aksatmak	V		opuszczać lekcje	
+dışarı	Adv		na zewnątrz; na dworze	
+dikkat etmek	V		uważać; być ostrożnym	
+dinlenmek	V		odpoczywać; brzmieć	
+diş	N		ząb	
+doğru	Prep		do; w kierunku; blisko	
+dokuza çeyrek kala	Adv		bez piętnastu minut dziewiąta	
+dolayısıyla	Adv		w związku z tym; z tego powodu	
+dolmuş	N		marszrutka	
+eğlenmek	V		bawić się; dobrze się bawić	
+el yüz yıkamak	V		myć twarz i ręce	
+elbette	Adv		oczywiście; niechybnie; pewnie	
+eldiven	N		rękawica	
+fırça	N		szczotka; pędzel	
+fırçalamak	V		czyścić szczotką	
+fırsat			okazja; możliwość; szansa	
+fırsat kaçırmak	V		przegapić okazję; zmarnować szansę	
+gayet	Adv		bardzo; całkiem; naprawdę	
+gayret etmek	V		starać się	
+geç	Adj		późny; późno	
+geç kalmak	V		spóźniać się	
+geçmek	V		przechodzić; mijać; przekraczać	
+gerekmek	V		być koniecznym; być potrzebnym; trzeba	
+giyinmek	V		ubierać się; zakładać	
+haber vermek	V		informować; powiadamiać	
+hafta içi	Adv		w dni robocze	
+hafta sonları	N		weekend	
+hareketli	Adj		ożywiony; ruchliwy	
+havalimanı	N		lotnisko	
+hayat	N		życie	
+hemen	Adv		natychmiast; zaraz	
+hep	Part		wszystko; cały; zawsze	
+hiç	Part		w ogóle; wcale	
+hoca	N		nauczyciel; profesor	
+iklim	N		klimat	
+indirmek	V		pobierać; obniżać	
+inek	N		krowa; nerd	
+işitmek	V		słyszeć; usłyszeć	
+it			piesio; psina; kundel; kejter; gad; drań	
+kahvaltı yapmak	V		śniadanie jeść; śniadać	
+kalkmak	V		wstawać; wychodzić	
+kalmak	V		zostawać; zostać; pozostać	
+kantin	N		stołówka; bufet	
+karşılamak	V		spotykać; witać	
+kavuşmak	V		spotykać; osiągać; łączyć się	
+kendi	Pron		sam; siebie	
+kervan	N		karawana	
+kırılmak	V		łamać; psuć; obrażać się	
+kışın	Adv		zimą	
+koymak	V		kłaść; stawiać; zostawiać	
+kuzey	N		północ	
+kültür	N		kultura	
+kütüphane	N		biblioteka	
+lokanta	N		restauracja	
+on dokuz	Num		dziewiętnaście	
+müsait	Adj		odpowiedni; dogodny; dostępny	
+öğrenmek	V		nauczyć się; dowiedzieć się	
+önce	Adv		najpierw; wcześniej; zanim	
+sabahlar	N		rano	
+sabit	Adj		stały; stabilny	
+sağmak	V		doić	
+satmak	V		sprzedawać; zdradzać	
+sekiz buçuk	Num		ósemka	
+sekizi çeyrek geçe			ósmą ćwierć	
+servis	N		dostawa; obsługa	
+soğuk	Adj		zimny; nieprzyjazny; wrogi	
+sohbet etmek	V		rozmawiać	
+sorumluluk sahibi	Adj		odpowiedzialny	
+sürmek	V		trwać; jeździć	
+şapka	N		kapelusz	
+takip etmek	V		śledzić; obserwować	
+tabii	Adv		oczywiście; naturalnie	
+televizyon izlemek	V		oglądać telewizję	
+teneffüs	N		przerwa; pauza	
+testi	N		gliniane naczynie; dzban	
+tokuşmak	V		zderzać się; walczyć	
+toplamak	V		zbierać; sprzątać	
+üç buçuk	Num		trzy i pół	
+ücret	N		opłata; wynagrodzenie; płaca	
+ürümek	V		szczekać; wyć	
+üşütmek	V		marznąć; przeziębiać się	
+ya da	Conj		albo; lub	
+yakından	Adv		z bliska; bezpośrednio	
+yemek yemek	V		jeść	
+yoğun	Adj		gęsty; intensywny; zajęty	
+yön	N		strona; kierunek	
+yurt	N		internat; jurta; ojczyzna	
+yüzmek	V		pływać; płynąć	
+zaman	N		czas; era; zawsze	
+# === 14 ===
+açlık	N		głód	
+ağabey	N		starszy brat	
+ak sakallı	Adj		siwobrody; starzec	
+akıllı	Adj		inteligentny; bystry	
+akran	N		rówieśnik	
+alan	N		obszar; pole; plac	
+alay etmek	V		wyśmiewać; naśmiewać się	
+ancak	Adv		tylko; jednak	
+apaydınlık	Adj		jasny; świetlisty	
+aradan	Prep		od tego czasu; w międzyczasie	
+arı	Adj		czysty	
+artık	Part		już; teraz; od teraz	
+aşmak	V		przekraczać; pokonywać; przechodzić	
+atlamak	V		skakać; pokonywać	
+aydınlanmak	V		oświetlać się	
+bağırmak	V		krzyczeć; krzyknąć	
+batı	N		zachód	
+bile	Part		nawet	
+bir gün	Adv		pewnego dnia; kiedyś	
+birlikte	Adv		razem; wspólnie	
+bitik	Adj		nemożny	
+bol	Adj		obfity; duży	
+bulmak	V		znaleźć; znajdować; odkryć; odkrywać; wynaleźć; wynajdować	
+bunun için	Prep		z tego powodu; dlatego; więc	
+bura	Pron		tutaj; to miejsce	
+buraya	Adv		tutaj; tu	
+burda	Adv		tutaj	
+bu yüzden	Adv		z tego powodu; dlatego	
+cevap	N		odpowiedź; reakcja	
+çabuk	Adv		szybko; prędko; zaraz; wkrótce	
+çalışkan	Adj		pracowity; pilny	
+çayır	N		łąka; pastwisko	
+çevre	N		otoczenie; środowisko	
+месности вокруг чего-либо	N		okolice; obszar	
+çökmek	V		klęczeć; runąć	
+çırpmak	V		klaskać	
+çocukluk	N		dzieciństwo	
+çoktan	Adv		dawno; już	
+danışmak	V		radzić się; konsultować	
+dar	Adj		wąski	
+dayı	N		wujek; stryj	
+derviş	N		derwisz	
+devam	N		ciąg dalszy; kontynuacja	
+doğmak	V		rodzić; wschodzić	
+doğru	Adj		poprawny; prawdziwy; prosty	
+doğu	N		wschód	
+doğuş	N		wschód; narodziny	
+doruk	N		szczyt; wierzchołek	
+duru	Adj		czysty; przejrzysty	
+erken	Adv		wcześnie; wczesny	
+geçen	Adj		miniony; przeszły; ubiegły	
+geçit	N		przejście; defilada; parada; pochód	
+gelişmek	V		rozwijać się	
+geniş	Adj		szeroki; przestronny	
+gibi	Prep		jak; podobnie	
+görünmek	V		być widocznym; pojawiać się; wyglądać	
+gülmek	V		śmiać się	
+güneş	N		słońce	
+günlük güneşlik	Adj		słoneczny; jasny	
+gür	Adj		buśny; mocny	
+hadi, haydi!	Intj		no dalej; chodź; śmiało; weź	
+hastalık	N		choroba	
+ışık	N		światło; natchnienie	
+ışıklı	Adj		oświetlony	
+ikindi	N		popołudnie	
+ileri(ye)	Adv		do przodu; naprzód	
+iyi	Adj		dobrze; dobry	
+kahve	N		kawa	
+kapamak	V		zamykać; zasłaniać; wyłączać	
+kaplamak	V		pokrywać	
+kaya	N		skała	
+kesmek	V		ciąć; odcinać; przerywać; zasłaniać	
+koşmak	V		biec	
+köy	N		wieś	
+kurmak	V		zakładać; tworzyć; montować; budować	
+kurtulmak	V		uciec; pozbyć się	
+merak etmek	V		interesować się; martwić się	
+o zaman	Adv		wtedy	
+olmak	V		być; stawać się	
+onun için	Prep		dlatego; z tego powodu	
+oralar	Pron		tamte miejsca	
+orası	Pron		tamto miejsce	
+ot	N		trawa	
+oynamak	V		grać; tańczyć	
+oysa	Conj		lecz; ale	
+öğle	N		południe	
+öte	Adj		poza	
+ağırbaşlı	Adj		poważny; dostojny	
+öyleyse	Adv		w takim razie; więc	
+pırıl pırıl	Adj		olśniewający	
+sararmak	V		żółknąć; blednąć	
+serpilmek	V		rozprzestrzeniać się; rozlewać się	
+seslenmek	V		zawołać; krzyknąć	
+sevinç	N		radość; szczęście	
+solmak	V		więdnąć; blednąć	
+söz	N		słowo; mowa; obietnica	
+şöyle	Adv		tak; w ten sposób	
+şu	Pron		ten; tamten	
+tasvir etmek	V		opisywać	
+taş	N		kamień; skała	
+taşımak	V		nosić; przenosić	
+taşınmak	V		przeprowadzać się; przenieść się	
+tepe	N		wzgórze; szczyt	
+tırmanmak	V		piąć się	
+ulu	Adj		ogromny; wysoki	
+uzak	Adj		daleki; odległy	
+ürün	N		produkt; wyrób	
+verimli	Adj		wydajny; wydolny; sprawny	
+yaka	N		kołnierz; strona	
+yakarmak	V		prosić; błagać	
+yalvarmak	V		błagać; prosić; upraszać	
+yan	N		strona; bok	
+yemyeşil	Adj		soczyście zielony	
+yeniden	Adv		ponownie; znowu	
+yetişmek	V		dorastać; nadążać	
+yoksul	Adj		biedny; ubogi	
+yüzünden	Prep		z powodu; przez	
+zayıf	Adj		słaby; chudy	
+zıplamak	V		odbijać	
+# === 15 ===
+aç	Adj		głodny; łapczywy	
+açıklamak	V		wyjaśniać; tłumaczyć	
+akıl	N		umysł; rozum; rozsądek	
+akşamlar	N		wieczory	
+aldanmak	V		oszukiwać się; dać się oszukać	
+alışmak	V		przyzwyczajać; oswajać	
+alkışlamak	V		klaskać; chwalić	
+amaç	N		cel	
+amca	N		stryj; wujek	
+anlamak	V		rozumieć; pojmować	
+arkasından	Prep		za; po	
+asılmak	V		wieszać się	
+aşağı(ya)	Adv		w dół	
+ayran	N		ajran	
+azığ	N		prowiant; zapasy	
+badem	N		migdał	
+bakalım	Part		popatrzmy; no cóż	
+baklava	N		baklawa	
+bal	N		miód	
+baş	N		głowa; początek; szczyt	
+başından savmak	V		pozbyć się; uniknąć	
+başkent	N		stolica	
+başlamak	V		zaczynać; rozpoczynać	
+belli	Adj		jasny; oczywisty; znany	
+beri	Prep		od	
+besiye çekiliş	N		odchudzenie	
+besiye çekmek	V		tuczyć	
+bir türlü	Adv		w żaden sposób; w żadnym razie	
+birbirinize	Pron		wzajemnie; do siebie	
+birlik	N		jedność; związek; oddział	
+börek	N		ciasto; burek	
+bulut	N		chmura; obłok	
+burdan	Adv		stąd	
+can	N		dusza; kochanie	
+ceviziçi	N		jądro orzecha włoskiego	
+çalmak	V		kraść; grać; uderzać	
+çalışmak	V		starać się; pracować	
+çarık	N		czaryki	
+çökmek	V		klęczeć; runąć	
+çörek	N		bułka; ciastko	
+dam	N		dach	
+dayamak	V		opierać się	
+dev	N		olbrzym; gigant	
+dilek	N		życzenie; chęć	
+direnmek	V		odporować; nalegać	
+diye	Conj		żeby; ponieważ; aby	
+dolma	N		gołąbki; dolma	
+donuk	Adj		matowy; blady; szary	
+döşek	N		materac; łóżko	
+dövmek	V		bić; trzepać	
+duymak	V		słyszeć; czuć	
+el	N		ręka	
+erkenden	Adv		wcześnie; o świcie	
+ermek	V		osiągać; docierać; dojrzewać	
+eski püskü	Adj		zużyty; stary	
+esmek	V		wiać; dmuchać	
+et	N		mięso	
+fındık			orzech laskowy	
+fırlamak	V		lecieć; wystrzelić	
+gece	N		noc	
+girişmek	V		zaczynać; podejmować	
+giysi	N		odzież; ubranie	
+görünüş	N		wygląd	
+gözlemek	V		obserwować; wypatrywać	
+güçlenmek	V		nabierać sił; wzmacniać się	
+gülümsemek	V		uśmiechać się	
+hadi bakalım	Part		no dobrze, zaczynajmy; dobrze, zaczynamy	
+hal	N		stan; sytuacja	
+halay	N		taniec ludowy; taniec grupowy	
+hele	Part		szczególnie; w końcu	
+hep birden	Adv		razem; nagle	
+hep birlikte	Adv		razem; wspólnie	
+Hızır	N		Hızır	
+hiç	Part		w ogóle; zupełnie	
+hiddet	N		gniew; wściekłość	
+horon	N		horon	
+hoşaf	N		kompot	
+ışıl ışıl	Adv		błyszcząco; jasno	
+ilişki	N		stosunek; związek	
+inanmak	V		wierzyć	
+ip	N		sznurek	
+itmek	V		pchać; popychać	
+iyice	Adv		dobrze; dokładnie; całkiem dobrze	
+izin	N		pozwolenie; ślad	
+kaçmak	V		uciec; uciekać	
+kalabalık	N		tłum; zatłoczony	
+kandırmak	V		oszukiwać; wprowadzać w błąd	
+karın	N		brzuch; żołądek	
+kavga	N		kłótnia; bójka; konflikt; spór	
+Kayaönü	N		podnóże skały	
+kaymak	N		kajmak; ślizgać się	
+kıpırdamak	V		poruszać się; ruszać się	
+kırk	Num		czterdzieści	
+kırk birinci	Num		czterdzieści pierwszy	
+kırpıştırmak	V		mrugać	
+kızarmak	V		czerwienieć; smażyć się	
+közmek	V		złościć się	
+kol	N		ramię	
+komşu	N		sąsiad	
+koskoca	Adj		duży; ogromny	
+kovalamak	V		ścigać; gonić	
+kurnaz	Adj		chytry; sprytny; cwany	
+kurtarmak	V		ratować; wybawiać	
+merak	N		ciekawość; troska	
+nereden	Adv		skąd	
+olan	Adj		obecny	
+orda	Adv		tam	
+ordan	Adv		stamtąd	
+öğleyin	Adv		w południe	
+paldır küldür	Adv		hucznie; z hukiem	
+parlamak	V		błyszczeć; świecić	
+pilav	N		pilaw	
+savuşmak	V		uciekać; oddalać się	
+selâm vermek	V		witać	
+semirmek	V		tyć; nabierać na wadze	
+serpmek	V		rozsiewać; rozsypywać	
+sıcak	Adj		gorący; ciepły; troskliwy; przyjazny	
+sığmak	V		mieścić się; wchodzić	
+sırt	N		plecy	
+sıska	Adj		chudy; słaby	
+soğuk	Adj		zimny; nieprzyjazny; wrogi; wredny	
+soluk	Adj		blady; wyblakły	
+son	N		koniec; skutek; rezultat	
+sökmek	V		wyjmować; rozbierać; pruć	
+süt	N		mleko	
+şaşmak	V		zdziwić się; zaskoczyć; zdumieć się	
+şerbet	N		sorbet	
+şişmanlamak	V		tyć	
+şurda	Adv		tutaj; tam	
+tatlı	N		słodki; deser	
+tavuk	N		kura; kogut	
+tef	N		bęben	
+ter	N		pot	
+türkü	N		turecka pieśń ludowa	
+türlü	Adj		różny; rozmaity	
+vaka	N		wydarzenie; sprawa	
+uçmak	V		latać; lecieć	
+ulaşmak	V		dochodzić; docierać; dosięgać	
+unutmak	V		zapominać	
+uyanmak	V		budzić się; obudzić się	
+üstünde	Prep		na	
+üstüne	Prep		na	
+üşüşmek	V		ściskać się	
+üzüm	N		winogrono	
+yağ	N		olej; masło; tłuszcz	
+yanıtlamak	V		odpowiadać	
+yardım etmek	V		pomagać	
+yavaş yavaş	Adv		powoli; stopniowo; pomału	
+yaz	N		lato	
+yerleştirmek	V		umieszczać; instalować	
+yıkmak	V		niszczyć; burzyć; łamać	
+yırtık pırtık	Adj		podarty; poszarpany	
+yorgunluk	N		zmęczenie	
+yöresinde	Prep		okolica; w pobliżu; w okolicy	
+yumuşak	Adj		miękki; miły; łagodny	
+yuvarlanmak	V		toczyć się; staczać się	
+yüklemek	V		ładować; pobierać	
+yüksekçe	Adj		dość wysoki	
+yüz	N		twarz; strona; powierzchnia	
+zor	Adj		trudny; ciężki	
+zorla	Adv		zmuszony; na siłę	
+zurna	N		żurna	

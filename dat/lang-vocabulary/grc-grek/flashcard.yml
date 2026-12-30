@@ -39,6 +39,8 @@ video: []
 image: []
 
 data:
+- filename: ./brooke-2011-vocabulary-pol-latn.csv
+  tags: ['brooke-2011']
 - filename: ./anthropos-1960-vocabulary-pol-latn.csv
   tags: ['anthropos-1960']
 - filename: ./meichen-2012-vocabulary-pol-latn.csv

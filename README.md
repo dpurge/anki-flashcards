@@ -6,6 +6,7 @@ Build with `task`:
 
 ```sh
 task clean build
+task build APKG=grc-grek-vocabulary
 ```
 
 Build with `anki-build`:
